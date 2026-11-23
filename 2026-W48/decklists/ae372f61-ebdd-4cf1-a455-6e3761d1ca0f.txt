@@ -1,0 +1,33 @@
+;; title: The Man Who Seeks Pleasure [1st @ Brighton and Cambridge]
+;; identity-code: 30051
+;; notes: https://netrunnerdb.com/en/decklist/ae372f61-ebdd-4cf1-a455-6e3761d1ca0f/the-man-who-seeks-pleasure-1st-brighton-and-cambridge-
+
+Agenda (12)
+2x Freedom of Information
+3x Kingmaking
+3x Oracle Thinktank
+3x Superconducting Hub
+1x Tomorrowʼs Headline
+
+Asset (13)
+2x Behold!
+3x Moon Pool
+3x Nihilo Agent
+3x Spin Doctor
+2x Svyatogor Excavator
+
+Upgrade (1)
+1x The Holo Man
+
+Operation (12)
+1x Bigger Picture
+2x Oppo Research
+3x Predictive Planogram
+1x Shipment from Vladisibirsk
+2x Top-Down Solutions
+3x Your Digital Life
+
+ICE (6)
+3x Ping
+1x Starlit Knight
+2x Virtual Service Agent

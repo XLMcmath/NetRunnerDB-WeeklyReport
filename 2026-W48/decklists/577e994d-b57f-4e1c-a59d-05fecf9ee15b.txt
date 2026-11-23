@@ -1,0 +1,30 @@
+;; title: Up in Arms
+;; identity-code: 30019
+;; notes: https://netrunnerdb.com/en/decklist/577e994d-b57f-4e1c-a59d-05fecf9ee15b/up-in-arms
+
+Event (18)
+2x Burner
+3x Creative Commission
+2x Deep Dive
+2x Harmony AR Therapy
+3x Ritual
+3x Spark of Inspiration
+3x Sure Gamble
+
+Hardware (6)
+1x AirbladeX (JSRF Ed.)
+1x Boomerang
+2x Hermes
+1x Simulchip
+1x Touchstone
+
+Program (3)
+2x Lobisomem
+1x Orca
+
+Resource (14)
+3x Dr. Nuka Vrolyck
+2x Hannah "Wheels" Pilintra
+3x Juli Moreira Lee
+3x Stoneship Chart Room
+3x Telework Contract

@@ -1,0 +1,36 @@
+;; title: Reapality+ (UNDEFEATED & 2nd @ Run the Rhine 2026)
+;; identity-code: 30051
+;; notes: https://netrunnerdb.com/en/decklist/ef80074f-b514-4cf3-a428-cd9f8ecd2532/reapality-undefeated-2nd-run-the-rhine-2026-
+
+Agenda (8)
+3x Next Big Thing
+1x Oracle Thinktank
+3x Orbital Superiority
+1x Tomorrowʼs Headline
+
+Asset (15)
+1x Behold!
+2x Federal Fundraising
+2x Gaslight
+3x Nihilo Agent
+3x Reaper Function
+3x Spin Doctor
+1x Svyatogor Excavator
+
+Upgrade (2)
+2x The Holo Man
+
+Operation (11)
+1x Bigger Picture
+2x End of the Line
+2x Oppo Research
+1x Predictive Planogram
+1x Public Trail
+1x Shipment from Vladisibirsk
+3x Your Digital Life
+
+ICE (8)
+1x Doomscroll
+3x Ping
+2x Unsmiling Tsarevna
+2x Virtual Service Agent

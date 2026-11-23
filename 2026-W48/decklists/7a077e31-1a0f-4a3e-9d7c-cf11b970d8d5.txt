@@ -1,0 +1,32 @@
+;; title: Galentines Day v1.0
+;; identity-code: 33021
+;; notes: https://netrunnerdb.com/en/decklist/7a077e31-1a0f-4a3e-9d7c-cf11b970d8d5/galentines-day-v1-0
+
+Event (15)
+1x Burner
+3x Creative Commission
+1x Deep Dive
+1x Illumination
+3x Pinhole Threading
+3x Ritual
+3x Sure Gamble
+
+Hardware (5)
+2x Cataloguer
+2x DZMZ Optimizer
+1x Hermes
+
+Program (10)
+2x Azimat
+2x Echelon
+3x Propeller
+1x Rising Tide
+2x Unity
+
+Resource (15)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+2x Environmental Testing
+2x Hannah "Wheels" Pilintra
+3x Juli Moreira Lee
+2x Telework Contract

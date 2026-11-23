@@ -1,0 +1,32 @@
+;; title: Just try again (1st at Ultimate Showdown)
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/8f49fe55-2d81-4b5c-affb-db1507bb2d06/just-try-again-1st-at-ultimate-showdown-
+
+Agenda (11)
+3x Fujii Asset Retrieval
+3x Hybrid Release
+1x Longevity Serum
+2x Regenesis
+2x Sericulture Expansion
+
+Asset (17)
+3x Bladderwort
+3x Cohort Guidance Program
+3x Moon Pool
+3x Phật Gioan Baotixita
+3x Spin Doctor
+2x The Powers That Be
+
+Operation (11)
+1x End of the Line
+3x Hansei Review
+2x Mindscaping
+2x Oppo Research
+3x Petty Cash
+
+ICE (10)
+3x Anemone
+1x Boto
+1x Scatter Field
+3x Semak-samun
+2x Whitespace

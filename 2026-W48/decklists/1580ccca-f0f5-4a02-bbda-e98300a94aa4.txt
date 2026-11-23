@@ -1,0 +1,35 @@
+;; title: Welcome Back to the Jungle (17th @ Ultimate Showdown)
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/1580ccca-f0f5-4a02-bbda-e98300a94aa4/welcome-back-to-the-jungle-17th-ultimate-showdown-
+
+Agenda (8)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+3x Lotus Haze
+1x Send a Message
+
+Asset (7)
+2x Charlotte Caçador
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (11)
+2x Anoetic Void
+3x Ganked!
+3x La Costa Grid
+3x Mitra Aman
+
+Operation (8)
+3x Hansei Review
+2x Hedge Fund
+3x Petty Cash
+
+ICE (15)
+3x Anemone
+3x Boto
+1x Brân 1.0
+1x Cloud Eater
+3x Empiricist
+1x Flyswatter
+1x Tatu-Bola
+2x Tocsin

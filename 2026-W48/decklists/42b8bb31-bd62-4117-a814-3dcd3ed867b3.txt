@@ -1,0 +1,29 @@
+;; title: Bling Seb is new Meta! (1st at Ultimate Showdown)
+;; identity-code: 34066
+;; notes: https://netrunnerdb.com/en/decklist/42b8bb31-bd62-4117-a814-3dcd3ed867b3/bling-seb-is-new-meta-1st-at-ultimate-showdown-
+
+Event (18)
+3x Privileged Access
+3x Raindrops Cut Stone
+3x Steelskin Scarring
+3x Strike Fund
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (6)
+3x Bling
+3x Devil Charm
+
+Program (7)
+2x Audrey v2
+3x Gourmand
+1x Leech
+1x Rising Tide
+
+Resource (14)
+3x Arruaceiras Crew
+3x Friend of a Friend
+3x Hannah "Wheels" Pilintra
+1x Manuel Lattes de Moura
+3x No Free Lunch
+1x Valentina Ferreira Carvalho

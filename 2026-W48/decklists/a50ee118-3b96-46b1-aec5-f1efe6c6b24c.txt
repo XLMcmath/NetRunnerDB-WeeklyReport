@@ -1,0 +1,38 @@
+;; title: Twink Scrubbing - another mediocre Ob
+;; identity-code: 33057
+;; notes: https://netrunnerdb.com/en/decklist/a50ee118-3b96-46b1-aec5-f1efe6c6b24c/twink-scrubbing-another-mediocre-ob
+
+Agenda (9)
+1x Above the Law
+3x Azef Protocol
+3x Slash and Burn Agriculture
+2x The Basalt Spire
+
+Asset (14)
+3x Anthill Excavation Contract
+1x Phật Gioan Baotixita
+2x Regolith Mining License
+3x Spin Doctor
+3x Svyatogor Excavator
+1x The Powers That Be
+1x Wage Workers
+
+Upgrade (3)
+3x Mavirus
+
+Operation (6)
+3x Hedge Fund
+3x Measured Response
+
+ICE (17)
+1x Afshar
+1x Descent
+2x Envelopment
+3x Event Horizon
+1x Flyswatter
+1x Kessleroid
+3x Maskirovka
+1x Sleipnir
+2x Stavka
+1x Tithe
+1x Winchester

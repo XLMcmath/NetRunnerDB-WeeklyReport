@@ -1,0 +1,33 @@
+;; title: Ribbon Factory [1st @ Brighton and Cambridge]
+;; identity-code: 36009
+;; notes: https://netrunnerdb.com/en/decklist/abcf49d6-c423-4a0c-978e-737ef9a7acf1/ribbon-factory-1st-brighton-and-cambridge-
+
+Event (18)
+2x Bahia Bands
+3x Bravado
+1x Carpe Diem
+3x Clean Getaway
+3x Pinhole Threading
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (5)
+2x Boomerang
+2x Hermes
+1x WAKE Implant v2A-JRJ
+
+Program (8)
+2x Cezve
+2x Curupira
+1x Echelon
+1x Revolver
+2x Shibboleth
+
+Resource (14)
+3x Daily Casts
+2x Dr. Nuka Vrolyck
+3x DreamNet
+1x Mystic Maemi
+1x Paladin Poemu
+3x The Class Act
+1x The Twinning
