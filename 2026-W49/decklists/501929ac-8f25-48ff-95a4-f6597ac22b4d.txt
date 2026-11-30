@@ -1,0 +1,34 @@
+;; title: Pack No Free Lunch (3rd @ Whimsy CTK)
+;; identity-code: 36009
+;; notes: https://netrunnerdb.com/en/decklist/501929ac-8f25-48ff-95a4-f6597ac22b4d/pack-no-free-lunch-3rd-whimsy-ctk-
+
+Event (16)
+1x Bahia Bands
+3x Bravado
+3x Clean Getaway
+3x Pinhole Threading
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (7)
+1x AirbladeX (JSRF Ed.)
+2x Boomerang
+3x Hermes
+1x WAKE Implant v2A-JRJ
+
+Program (8)
+1x Carmen
+2x Cezve
+2x Curupira
+1x Revolver
+2x Shibboleth
+
+Resource (14)
+3x Daily Casts
+2x Dr. Nuka Vrolyck
+3x DreamNet
+1x Fencer Fueno
+1x Mystic Maemi
+1x Paladin Poemu
+2x The Class Act
+1x The Twinning

@@ -1,0 +1,34 @@
+;; title: New Corp Deck
+;; identity-code: 30035
+;; notes: https://netrunnerdb.com/en/decklist/8c309f68-4ea1-4dc9-b182-492b43f22093/new-corp-deck
+
+Agenda (9)
+1x Luminal Transubstantiation
+3x Offworld Office
+1x Orbital Superiority
+2x Send a Message
+2x Superconducting Hub
+
+Asset (10)
+3x Nico Campaign
+3x Regolith Mining License
+1x Spin Doctor
+3x Urtica Cipher
+
+Upgrade (3)
+1x Anoetic Void
+2x Manegarm Skunkworks
+
+Operation (9)
+1x Hedge Fund
+2x Predictive Planogram
+3x Seamless Launch
+3x Sprint
+
+ICE (11)
+2x Ansel 1.0
+2x Brân 1.0
+1x Diviner
+2x Palisade
+2x Tithe
+2x Whitespace

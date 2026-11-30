@@ -1,0 +1,33 @@
+;; title: seamless lunch
+;; identity-code: 33104
+;; notes: https://netrunnerdb.com/en/decklist/e475d4c8-4d1c-4a0f-a4d8-d48604f9aa1a/seamless-lunch
+
+Agenda (7)
+3x Fujii Asset Retrieval
+1x Send a Message
+3x Vulnerability Audit
+
+Asset (11)
+3x Byte!
+3x Charlotte Caçador
+3x Regolith Mining License
+2x Spin Doctor
+
+Upgrade (5)
+2x Anoetic Void
+3x La Costa Grid
+
+Operation (11)
+3x Hansei Review
+3x Hedge Fund
+3x Petty Cash
+2x Seamless Launch
+
+ICE (15)
+3x Attini
+3x Brân 1.0
+1x Cloud Eater
+3x Empiricist
+1x Knowledge Seeker
+1x Lionsmane
+3x Tatu-Bola

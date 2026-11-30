@@ -1,0 +1,31 @@
+;; title: No Docs Allowed (1st at Philly CTK)
+;; identity-code: 30059
+;; notes: https://netrunnerdb.com/en/decklist/8ddb9749-3b8a-4edc-8649-307a9c863e60/no-docs-allowed-1st-at-philly-ctk-
+
+Agenda (9)
+3x Greenmail
+3x Sacrifice Zone Expansion
+3x The Basalt Spire
+
+Asset (6)
+3x Anthill Excavation Contract
+3x Charlotte Caçador
+
+Upgrade (2)
+2x Malapert Data Vault
+
+Operation (12)
+1x Big Deal
+2x Government Subsidy
+3x Hedge Fund
+2x Measured Response
+2x Myōshu
+2x Seamless Launch
+
+ICE (15)
+2x Biawak
+3x Event Horizon
+3x Kessleroid
+3x Maskirovka
+1x Pharos
+3x Tocsin

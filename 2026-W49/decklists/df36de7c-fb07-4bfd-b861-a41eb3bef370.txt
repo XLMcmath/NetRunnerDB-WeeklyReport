@@ -1,0 +1,30 @@
+;; title: Force of Rivendell
+;; identity-code: 33104
+;; notes: https://netrunnerdb.com/en/decklist/df36de7c-fb07-4bfd-b861-a41eb3bef370/force-of-rivendell
+
+Agenda (7)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+3x Send a Message
+
+Asset (18)
+3x Bladderwort
+3x Byte!
+3x Cohort Guidance Program
+3x Prāna Condenser
+3x Spin Doctor
+3x Urtica Cipher
+
+Operation (12)
+2x Flood the Market
+2x Fully Operational
+3x Hedge Fund
+2x Mindscaping
+3x Petty Cash
+
+ICE (12)
+3x Attini
+3x Empiricist
+1x Konjin
+3x Tatu-Bola
+2x Vampyronassa

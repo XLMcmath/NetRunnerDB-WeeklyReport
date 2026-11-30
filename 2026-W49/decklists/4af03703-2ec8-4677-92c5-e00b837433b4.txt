@@ -1,0 +1,33 @@
+;; title: No Thoughts, Head Empty
+;; identity-code: 33001
+;; notes: https://netrunnerdb.com/en/decklist/4af03703-2ec8-4677-92c5-e00b837433b4/no-thoughts-head-empty
+
+Event (26)
+2x Chastushka
+2x Creative Commission
+2x Finality
+2x Katorga Breakout
+2x Pinhole Threading
+3x Raindrops Cut Stone
+2x Running Hot
+3x Steelskin Scarring
+3x Strike Fund
+3x Sure Gamble
+1x The Price
+1x Wildcat Strike
+
+Hardware (5)
+3x Ghosttongue
+2x Marrow
+
+Program (10)
+1x Abaasy
+1x Begemot
+3x Botulus
+3x Fermenter
+1x Revolver
+1x Rising Tide
+
+Resource (4)
+3x Dr. Nuka Vrolyck
+1x Nurse Hạnh

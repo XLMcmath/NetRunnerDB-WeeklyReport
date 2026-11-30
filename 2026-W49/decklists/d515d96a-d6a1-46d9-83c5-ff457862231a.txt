@@ -1,0 +1,33 @@
+;; title: Show Me What You Got
+;; identity-code: 30010
+;; notes: https://netrunnerdb.com/en/decklist/d515d96a-d6a1-46d9-83c5-ff457862231a/show-me-what-you-got
+
+Event (17)
+3x Jailbreak
+3x Maintenance Access
+2x Mutual Favor
+2x Overclock
+3x Sure Gamble
+2x Tailgate
+2x Transfer of Wealth
+
+Hardware (11)
+3x Detente
+3x Docklands Pass
+3x Maglectric Rapid (748 Mod)
+2x Pennyshaver
+
+Program (13)
+2x Carmen
+2x Conduit
+1x Devadatta Drone
+2x Leech
+2x Marjanah
+2x Mayfly
+2x Sang Kancil
+
+Resource (8)
+2x Open Market
+2x Side Hustle
+2x Telework Contract
+2x Verbal Plasticity

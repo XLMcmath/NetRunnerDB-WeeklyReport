@@ -1,0 +1,6086 @@
+{
+  "issue": {
+    "week_id": "2026-W49",
+    "year": 2026,
+    "week_no": 49,
+    "days": 7,
+    "start": "2026-11-23T09:39:49.830982+00:00",
+    "generated": "2026-11-30T09:39:49.830982+00:00",
+    "generated_text": "2026-11-30 09:39",
+    "window_text": "2026-11-23 → 2026-11-30（最近 7 天）",
+    "total": 70,
+    "decks_shown": 21,
+    "stats": {
+      "total": 70,
+      "factions": [
+        [
+          "Anarch",
+          17
+        ],
+        [
+          "NBN",
+          10
+        ],
+        [
+          "Shaper",
+          10
+        ],
+        [
+          "Weyland",
+          10
+        ],
+        [
+          "Haas-Bioroid",
+          8
+        ],
+        [
+          "Jinteki",
+          7
+        ],
+        [
+          "Criminal",
+          6
+        ],
+        [
+          "Adam",
+          1
+        ],
+        [
+          "Neutral",
+          1
+        ]
+      ],
+      "identities": [
+        [
+          "大野·“凤凰”·燎: 烬中再起",
+          6
+        ],
+        [
+          "勒内·“野狼”·阿斯蒙特: 派对野兽",
+          5
+        ],
+        [
+          "星云人才: 制造明星",
+          4
+        ],
+        [
+          "网际传媒: 身临其境",
+          4
+        ],
+        [
+          "艾萨·阿方托夫: 生态起义者",
+          4
+        ],
+        [
+          "邦贡工团: 灾害突临之时",
+          3
+        ],
+        [
+          "阿里萨娜·罗查·纳胡: 街头艺术家",
+          3
+        ],
+        [
+          "伊雪克适应体: 维持多样性",
+          2
+        ]
+      ],
+      "sides": {
+        "runner": 35,
+        "corp": 35
+      },
+      "votes": 57,
+      "favorites": 29,
+      "comments": 17,
+      "unique_identities": 39
+    },
+    "sections": {
+      "dotw": [
+        "a0382483-094b-4507-8a96-7caa6ea0ecbf",
+        "f2e62e25-b0ff-4b22-ada5-845510f606db",
+        "75392a12-8608-4908-8e90-56c5ed48e7d0",
+        "6d1997d9-ff3d-48bf-936a-3411db8b7dda",
+        "9cc37751-7395-4dd2-a495-a7b4a1cb4e00",
+        "b3dad49d-7727-471a-a404-6630be5fd993"
+      ],
+      "hot": [
+        "8560d3d5-5aca-46ab-b67f-2bebddb2b63f",
+        "8ddb9749-3b8a-4edc-8649-307a9c863e60",
+        "65508e51-0284-4a38-acf5-8e3903ad9305",
+        "f09ca032-43d2-442f-86b5-36e7cc2b8e07",
+        "df36de7c-fb07-4bfd-b861-a41eb3bef370",
+        "1f073bef-b541-49a8-be09-5b481a798070",
+        "4af03703-2ec8-4677-92c5-e00b837433b4",
+        "af1af7ea-6f81-49dc-8ebc-687a7f696c52",
+        "8c309f68-4ea1-4dc9-b182-492b43f22093",
+        "e475d4c8-4d1c-4a0f-a4d8-d48604f9aa1a",
+        "501929ac-8f25-48ff-95a4-f6597ac22b4d",
+        "d515d96a-d6a1-46d9-83c5-ff457862231a"
+      ],
+      "alltime": [
+        "42ac1023-04fa-4578-b4b5-28beb273335c",
+        "58c1c134-d80d-49c8-9156-022d112a850f",
+        "42b8bb31-bd62-4117-a814-3dcd3ed867b3"
+      ]
+    }
+  },
+  "decks": [
+    {
+      "uuid": "a0382483-094b-4507-8a96-7caa6ea0ecbf",
+      "url": "https://netrunnerdb.com/en/decklist/a0382483-094b-4507-8a96-7caa6ea0ecbf/absolution-is-denied-for-those-who-run",
+      "title": "Absolution is denied for those who run",
+      "identity_title": "Issuaq Adaptics: Sustaining Diversity",
+      "identity_code": "33104",
+      "author": "CroMag",
+      "author_url": "https://netrunnerdb.com/en/profile/53239/CroMag",
+      "reputation": "100",
+      "votes": 24,
+      "favorites": 15,
+      "comments": 16,
+      "faction": "jinteki",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-23T03:08:16+00:00",
+      "identity_zh": "伊雪克适应体: 维持多样性",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Jinteki",
+      "faction_color": "#e5484d",
+      "n_cards": 49,
+      "agenda_points": 21,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 118,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "34040",
+              "title": "Fujii Asset Retrieval",
+              "title_zh": "藤井资产回收",
+              "pack": "tai",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30069",
+              "title": "Send a Message",
+              "title_zh": "以儆效尤",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "26063",
+              "title": "Vulnerability Audit",
+              "title_zh": "疏漏审计",
+              "pack": "df",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35050",
+              "title": "Byte!",
+              "title_zh": "0交1",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34107",
+              "title": "Charlotte Caçador",
+              "title_zh": "夏洛特·卡萨多尔",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30071",
+              "title": "Regolith Mining License",
+              "title_zh": "表岩屑开采许可",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "30050",
+              "title": "Anoetic Void",
+              "title_zh": "无明虚空",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 4,
+              "qty": 2
+            },
+            {
+              "code": "27005",
+              "title": "La Costa Grid",
+              "title_zh": "拉科斯塔网阵",
+              "pack": "urbp",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "30048",
+              "title": "Hansei Review",
+              "title_zh": "自我反省",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "34042",
+              "title": "Attini",
+              "title_zh": "切叶蚁",
+              "pack": "tai",
+              "cost": 6,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "30039",
+              "title": "Brân 1.0",
+              "title_zh": "布兰1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "35041",
+              "title": "Bumi 1.0",
+              "title_zh": "布米1.0",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "haas-bioroid",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "34110",
+              "title": "Cloud Eater",
+              "title_zh": "食云者",
+              "pack": "rwr",
+              "cost": 10,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30054",
+              "title": "Funhouse",
+              "title_zh": "欢乐屋",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "33045",
+              "title": "Ivik",
+              "title_zh": "盲鳗",
+              "pack": "ms",
+              "cost": 7,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "35053",
+              "title": "Mycoweb",
+              "title_zh": "菌丝网",
+              "pack": "elev",
+              "cost": 8,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "36042",
+              "title": "Vicsek",
+              "title_zh": "维切克",
+              "pack": "vp",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            }
+          ],
+          "count": 16
+        }
+      ],
+      "api_votes": 24,
+      "api_favorites": 15,
+      "api_comments": 16
+    },
+    {
+      "uuid": "f2e62e25-b0ff-4b22-ada5-845510f606db",
+      "url": "https://netrunnerdb.com/en/decklist/f2e62e25-b0ff-4b22-ada5-845510f606db/vic-but-i-m-on-a-bus-and-need-to-get-coffee-9-22am-4-1-cos",
+      "title": "Vic but I'm on a bus and need to get coffee [9:22am]-4-1@CoS",
+      "identity_title": "Virtual Intelligence, P.I.: “You Can Call Me Vic”",
+      "identity_code": "36009",
+      "author": "cablooshe",
+      "author_url": "https://netrunnerdb.com/en/profile/31678/cablooshe",
+      "reputation": "981",
+      "votes": 27,
+      "favorites": 11,
+      "comments": 13,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-16T01:17:29+00:00",
+      "identity_zh": "虚拟智能私家侦探: “你可以叫我维克”",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 116,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "26074",
+              "title": "Bravado",
+              "title_zh": "虚张声势",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35014",
+              "title": "Clean Getaway",
+              "title_zh": "利落脱身",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "34068",
+              "title": "Privileged Access",
+              "title_zh": "特权访问",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            }
+          ],
+          "count": 15
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "34014",
+              "title": "Hermes",
+              "title_zh": "赫耳墨斯",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 2
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "30015",
+              "title": "Carmen",
+              "title_zh": "卡门",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "33017",
+              "title": "Cezve",
+              "title_zh": "土耳其咖啡壶",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34080",
+              "title": "Cupellation",
+              "title_zh": "灰吹精炼",
+              "pack": "rwr",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "34015",
+              "title": "Curupira",
+              "title_zh": "库鲁皮拉",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "34016",
+              "title": "Laser Pointer",
+              "title_zh": "激光笔",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "30032",
+              "title": "Mayfly",
+              "title_zh": "蜉蝣",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "34018",
+              "title": "Shibboleth",
+              "title_zh": "示播列",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30026",
+              "title": "Unity",
+              "title_zh": "团结",
+              "pack": "sg",
+              "cost": 3,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            }
+          ],
+          "count": 11
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "26094",
+              "title": "Daily Casts",
+              "title_zh": "每日播报",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "33092",
+              "title": "Dr. Nuka Vrolyck",
+              "title_zh": "努卡·弗罗丽克博士",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "26095",
+              "title": "DreamNet",
+              "title_zh": "梦网",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "27001",
+              "title": "Mystic Maemi",
+              "title_zh": "秘法师鸣蝉",
+              "pack": "urbp",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "35022",
+              "title": "Open Market",
+              "title_zh": "自由市场",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "26018",
+              "title": "The Class Act",
+              "title_zh": "一流选手",
+              "pack": "df",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 5,
+              "qty": 3
+            },
+            {
+              "code": "33010",
+              "title": "The Twinning",
+              "title_zh": "孪晶",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "35033",
+              "title": "“Knickknack” O’Brian",
+              "title_zh": "“珍奇阁主”奥布莱恩",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            }
+          ],
+          "count": 17
+        }
+      ],
+      "api_votes": 27,
+      "api_favorites": 11,
+      "api_comments": 13
+    },
+    {
+      "uuid": "75392a12-8608-4908-8e90-56c5ed48e7d0",
+      "url": "https://netrunnerdb.com/en/decklist/75392a12-8608-4908-8e90-56c5ed48e7d0/caramelldansen-combo-pd-killer-",
+      "title": "Caramelldansen (Combo PD Killer)",
+      "identity_title": "MuslihaT: Multifarious Marketeer",
+      "identity_code": "35013",
+      "author": "NotAgain",
+      "author_url": "https://netrunnerdb.com/en/profile/40924/NotAgain",
+      "reputation": "3884",
+      "votes": 50,
+      "favorites": 33,
+      "comments": 8,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-07T21:42:52+00:00",
+      "identity_zh": "穆斯莉哈特: 多面营销专家",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 224,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "26074",
+              "title": "Bravado",
+              "title_zh": "虚张声势",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33012",
+              "title": "Carpe Diem",
+              "title_zh": "时不再来",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35014",
+              "title": "Clean Getaway",
+              "title_zh": "利落脱身",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33075",
+              "title": "Concerto",
+              "title_zh": "协奏曲",
+              "pack": "ph",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33022",
+              "title": "Deep Dive",
+              "title_zh": "深潜",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 5,
+              "qty": 3,
+              "inf": 5
+            },
+            {
+              "code": "30028",
+              "title": "Jailbreak",
+              "title_zh": "越狱",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30011",
+              "title": "Mutual Favor",
+              "title_zh": "互惠互利",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "30029",
+              "title": "Overclock",
+              "title_zh": "超频",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "33076",
+              "title": "Reprise",
+              "title_zh": "再现部",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34012",
+              "title": "S-Dobrado",
+              "title_zh": "S型猴翻",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36012",
+              "title": "Tailgate",
+              "title_zh": "尾随",
+              "pack": "vp",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            }
+          ],
+          "count": 32
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "27002",
+              "title": "Swift",
+              "title_zh": "雨燕",
+              "pack": "urbp",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 3
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "34015",
+              "title": "Curupira",
+              "title_zh": "库鲁皮拉",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35020",
+              "title": "Sang Kancil",
+              "title_zh": "百灵鹿",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "26018",
+              "title": "The Class Act",
+              "title_zh": "一流选手",
+              "pack": "df",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 5,
+              "qty": 3
+            }
+          ],
+          "count": 3
+        }
+      ],
+      "api_votes": 50,
+      "api_favorites": 33,
+      "api_comments": 8
+    },
+    {
+      "uuid": "6d1997d9-ff3d-48bf-936a-3411db8b7dda",
+      "url": "https://netrunnerdb.com/en/decklist/6d1997d9-ff3d-48bf-936a-3411db8b7dda/good-luck",
+      "title": "Good Luck",
+      "identity_title": "René “Loup” Arcemont: Party Animal",
+      "identity_code": "30001",
+      "author": "Sindarin",
+      "author_url": "https://netrunnerdb.com/en/profile/17150/Sindarin",
+      "reputation": "665",
+      "votes": 88,
+      "favorites": 45,
+      "comments": 17,
+      "faction": "anarch",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-01T21:45:01+00:00",
+      "identity_zh": "勒内·“野狼”·阿斯蒙特: 派对野兽",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Anarch",
+      "faction_color": "#e08b0c",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 371,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "33068",
+              "title": "Raindrops Cut Stone",
+              "title_zh": "滴水穿石",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33004",
+              "title": "Steelskin Scarring",
+              "title_zh": "钢肤疤痕",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "34078",
+              "title": "Alarm Clock",
+              "title_zh": "闹钟",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "26069",
+              "title": "Gachapon",
+              "title_zh": "扭蛋机",
+              "pack": "ur",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "26070",
+              "title": "Keiko",
+              "title_zh": "惠子",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 6
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "30005",
+              "title": "Buzzsaw",
+              "title_zh": "电锯",
+              "pack": "sg",
+              "cost": 4,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30025",
+              "title": "Echelon",
+              "title_zh": "梯队",
+              "pack": "sg",
+              "cost": 3,
+              "faction": "shaper",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "30007",
+              "title": "Fermenter",
+              "title_zh": "发酵罐",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35007",
+              "title": "Gourmand",
+              "title_zh": "贪食者",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30008",
+              "title": "Leech",
+              "title_zh": "水蛭",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "35009",
+              "title": "Rising Tide",
+              "title_zh": "暗潮汹涌",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 15
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "26094",
+              "title": "Daily Casts",
+              "title_zh": "每日播报",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "33092",
+              "title": "Dr. Nuka Vrolyck",
+              "title_zh": "努卡·弗罗丽克博士",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            },
+            {
+              "code": "26073",
+              "title": "Paladin Poemu",
+              "title_zh": "圣骑士诗梦",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33010",
+              "title": "The Twinning",
+              "title_zh": "孪晶",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "26009",
+              "title": "Trickster Taka",
+              "title_zh": "诡术师塔卡",
+              "pack": "df",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1
+            }
+          ],
+          "count": 12
+        }
+      ],
+      "api_votes": 88,
+      "api_favorites": 45,
+      "api_comments": 17
+    },
+    {
+      "uuid": "9cc37751-7395-4dd2-a495-a7b4a1cb4e00",
+      "url": "https://netrunnerdb.com/en/decklist/9cc37751-7395-4dd2-a495-a7b4a1cb4e00/goodstuff-muslihat-worlds-2026-winner-",
+      "title": "goodstuff MuslihaT (Worlds 2026 winner)",
+      "identity_title": "MuslihaT: Multifarious Marketeer",
+      "identity_code": "35013",
+      "author": "Crunchums",
+      "author_url": "https://netrunnerdb.com/en/profile/2219/Crunchums",
+      "reputation": "909",
+      "votes": 59,
+      "favorites": 34,
+      "comments": 9,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "2026 World Champs",
+      "rotation": "Seventh Rotation",
+      "date": "2026-10-25T06:04:58+00:00",
+      "identity_zh": "穆斯莉哈特: 多面营销专家",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 254,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "34030",
+              "title": "Bahia Bands",
+              "title_zh": "巴伊亚手环",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "neutral-runner",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "26074",
+              "title": "Bravado",
+              "title_zh": "虚张声势",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33012",
+              "title": "Carpe Diem",
+              "title_zh": "时不再来",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35014",
+              "title": "Clean Getaway",
+              "title_zh": "利落脱身",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33066",
+              "title": "Finality",
+              "title_zh": "终局",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "30028",
+              "title": "Jailbreak",
+              "title_zh": "越狱",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30029",
+              "title": "Overclock",
+              "title_zh": "超频",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            }
+          ],
+          "count": 25
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "26075",
+              "title": "Boomerang",
+              "title_zh": "回力镖",
+              "pack": "ur",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "34014",
+              "title": "Hermes",
+              "title_zh": "赫耳墨斯",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 3
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "33017",
+              "title": "Cezve",
+              "title_zh": "土耳其咖啡壶",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34015",
+              "title": "Curupira",
+              "title_zh": "库鲁皮拉",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30008",
+              "title": "Leech",
+              "title_zh": "水蛭",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "32002",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "msbp",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "34018",
+              "title": "Shibboleth",
+              "title_zh": "示播列",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "34019",
+              "title": "Debbie \"Downtown\" Moreira",
+              "title_zh": "黛比·“闹市”·莫雷拉",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "26072",
+              "title": "Mystic Maemi",
+              "title_zh": "秘法师鸣蝉",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "26018",
+              "title": "The Class Act",
+              "title_zh": "一流选手",
+              "pack": "df",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 5,
+              "qty": 3
+            },
+            {
+              "code": "33010",
+              "title": "The Twinning",
+              "title_zh": "孪晶",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            }
+          ],
+          "count": 8
+        }
+      ],
+      "api_votes": 59,
+      "api_favorites": 34,
+      "api_comments": 9
+    },
+    {
+      "uuid": "b3dad49d-7727-471a-a404-6630be5fd993",
+      "url": "https://netrunnerdb.com/en/decklist/b3dad49d-7727-471a-a404-6630be5fd993/52-card-pickup-and-other-cultural-experiences-16th-worlds-",
+      "title": "52 card pickup and other cultural experiences (16th @Worlds)",
+      "identity_title": "Mercury: Chrome Libertador",
+      "identity_code": "34010",
+      "author": "OF15-15",
+      "author_url": "https://netrunnerdb.com/en/profile/34833/OF15-15",
+      "reputation": "894",
+      "votes": 39,
+      "favorites": 24,
+      "comments": 11,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "2026 World Champs",
+      "rotation": "Seventh Rotation",
+      "date": "2026-10-18T07:56:17+00:00",
+      "identity_zh": "墨丘利: 铬金解放者",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 52,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 176,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "26074",
+              "title": "Bravado",
+              "title_zh": "虚张声势",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33012",
+              "title": "Carpe Diem",
+              "title_zh": "时不再来",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35014",
+              "title": "Clean Getaway",
+              "title_zh": "利落脱身",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35015",
+              "title": "Lie Low",
+              "title_zh": "避风头",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "35016",
+              "title": "Maintenance Access",
+              "title_zh": "检修通道",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "33076",
+              "title": "Reprise",
+              "title_zh": "再现部",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "34012",
+              "title": "S-Dobrado",
+              "title_zh": "S型猴翻",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33004",
+              "title": "Steelskin Scarring",
+              "title_zh": "钢肤疤痕",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            },
+            {
+              "code": "30012",
+              "title": "Tread Lightly",
+              "title_zh": "蹑手蹑脚",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30002",
+              "title": "Wildcat Strike",
+              "title_zh": "野猫罢工",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            }
+          ],
+          "count": 35
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "34014",
+              "title": "Hermes",
+              "title_zh": "赫耳墨斯",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33078",
+              "title": "WAKE Implant v2A-JRJ",
+              "title_zh": "尾迹植入体v2A-JRJ",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "34080",
+              "title": "Cupellation",
+              "title_zh": "灰吹精炼",
+              "pack": "rwr",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "34081",
+              "title": "Malandragem",
+              "title_zh": "街头智慧",
+              "pack": "rwr",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            },
+            {
+              "code": "34082",
+              "title": "Physarum Entangler",
+              "title_zh": "纠缠绒泡菌",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "34073",
+              "title": "Arruaceiras Crew",
+              "title_zh": "暴力团伙",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2,
+              "inf": 3
+            },
+            {
+              "code": "26018",
+              "title": "The Class Act",
+              "title_zh": "一流选手",
+              "pack": "df",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 5,
+              "qty": 3
+            }
+          ],
+          "count": 5
+        }
+      ],
+      "api_votes": 39,
+      "api_favorites": 24,
+      "api_comments": 11
+    },
+    {
+      "uuid": "8560d3d5-5aca-46ab-b67f-2bebddb2b63f",
+      "url": "https://netrunnerdb.com/en/decklist/8560d3d5-5aca-46ab-b67f-2bebddb2b63f/temple-of-malady-taib-vs-scrubs-showmatch",
+      "title": "Temple of Malady - TAIB vs Scrubs showmatch",
+      "identity_title": "Ryō “Phoenix” Ōno: Out of the Ashes",
+      "identity_code": "35001",
+      "author": "koga",
+      "author_url": "https://netrunnerdb.com/en/profile/4307/koga",
+      "reputation": "4539",
+      "votes": 15,
+      "favorites": 10,
+      "comments": 4,
+      "faction": "anarch",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-23T11:26:13+00:00",
+      "identity_zh": "大野·“凤凰”·燎: 烬中再起",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Anarch",
+      "faction_color": "#e08b0c",
+      "n_cards": 46,
+      "agenda_points": 0,
+      "influence": 17,
+      "influence_limit": 17,
+      "min_deck_size": 45,
+      "score": 69,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "33068",
+              "title": "Raindrops Cut Stone",
+              "title_zh": "滴水穿石",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33004",
+              "title": "Steelskin Scarring",
+              "title_zh": "钢肤疤痕",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34001",
+              "title": "Strike Fund",
+              "title_zh": "罢工基金",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "34002",
+              "title": "The Price",
+              "title_zh": "代价",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 14
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "26093",
+              "title": "Buffer Drive",
+              "title_zh": "缓存驱动器",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "34014",
+              "title": "Hermes",
+              "title_zh": "赫耳墨斯",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2,
+              "inf": 3
+            },
+            {
+              "code": "26085",
+              "title": "Simulchip",
+              "title_zh": "模拟芯片",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "36003",
+              "title": "The Tungsten Tailor",
+              "title_zh": "点冰点降",
+              "pack": "vp",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "30004",
+              "title": "Botulus",
+              "title_zh": "肉毒杆菌",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30005",
+              "title": "Buzzsaw",
+              "title_zh": "电锯",
+              "pack": "sg",
+              "cost": 4,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30007",
+              "title": "Fermenter",
+              "title_zh": "发酵罐",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35008",
+              "title": "Hantu",
+              "title_zh": "魑魅魍魉",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30008",
+              "title": "Leech",
+              "title_zh": "水蛭",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "35009",
+              "title": "Rising Tide",
+              "title_zh": "暗潮汹涌",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "26094",
+              "title": "Daily Casts",
+              "title_zh": "每日播报",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            },
+            {
+              "code": "34009",
+              "title": "Lago Paranoá Shelter",
+              "title_zh": "帕拉诺阿湖动物收容所",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "26073",
+              "title": "Paladin Poemu",
+              "title_zh": "圣骑士诗梦",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "36008",
+              "title": "Stick and Poke",
+              "title_zh": "针仔与戳仔",
+              "pack": "vp",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33010",
+              "title": "The Twinning",
+              "title_zh": "孪晶",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "26009",
+              "title": "Trickster Taka",
+              "title_zh": "诡术师塔卡",
+              "pack": "df",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1
+            }
+          ],
+          "count": 13
+        }
+      ],
+      "api_votes": 15,
+      "api_favorites": 10,
+      "api_comments": 4
+    },
+    {
+      "uuid": "8ddb9749-3b8a-4edc-8649-307a9c863e60",
+      "url": "https://netrunnerdb.com/en/decklist/8ddb9749-3b8a-4edc-8649-307a9c863e60/no-docs-allowed-1st-at-philly-ctk-",
+      "title": "No Docs Allowed (1st at Philly CTK)",
+      "identity_title": "Weyland Consortium: Built to Last",
+      "identity_code": "30059",
+      "author": "SunClover",
+      "author_url": "https://netrunnerdb.com/en/profile/51407/SunClover",
+      "reputation": "43",
+      "votes": 12,
+      "favorites": 7,
+      "comments": 2,
+      "faction": "weyland-consortium",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-25T22:39:06+00:00",
+      "identity_zh": "威兰财团: 建造不朽",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Weyland",
+      "faction_color": "#0e9f8a",
+      "n_cards": 44,
+      "agenda_points": 18,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 52,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "35070",
+              "title": "Greenmail",
+              "title_zh": "绿票讹诈",
+              "pack": "elev",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36056",
+              "title": "Sacrifice Zone Expansion",
+              "title_zh": "牺牲区扩张",
+              "pack": "vp",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "34123",
+              "title": "The Basalt Spire",
+              "title_zh": "玄武岩尖塔",
+              "pack": "rwr",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35072",
+              "title": "Anthill Excavation Contract",
+              "title_zh": "蚁丘挖掘合约",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34107",
+              "title": "Charlotte Caçador",
+              "title_zh": "夏洛特·卡萨多尔",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            }
+          ],
+          "count": 6
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "30066",
+              "title": "Malapert Data Vault",
+              "title_zh": "马拉柏特数据密库",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 2
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "33038",
+              "title": "Big Deal",
+              "title_zh": "大手笔",
+              "pack": "ms",
+              "cost": 17,
+              "faction": "haas-bioroid",
+              "faction_cost": 5,
+              "qty": 1,
+              "inf": 5
+            },
+            {
+              "code": "30064",
+              "title": "Government Subsidy",
+              "title_zh": "政府补贴",
+              "pack": "sg",
+              "cost": 10,
+              "faction": "weyland-consortium",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35078",
+              "title": "Measured Response",
+              "title_zh": "精准响应",
+              "pack": "elev",
+              "cost": 5,
+              "faction": "weyland-consortium",
+              "faction_cost": 4,
+              "qty": 2
+            },
+            {
+              "code": "36061",
+              "title": "Myōshu",
+              "title_zh": "妙手",
+              "pack": "vp",
+              "cost": 10,
+              "faction": "weyland-consortium",
+              "faction_cost": 4,
+              "qty": 2
+            },
+            {
+              "code": "30040",
+              "title": "Seamless Launch",
+              "title_zh": "无瑕发布会",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "35074",
+              "title": "Biawak",
+              "title_zh": "巨蜥",
+              "pack": "elev",
+              "cost": 14,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "36058",
+              "title": "Event Horizon",
+              "title_zh": "事件视界",
+              "pack": "vp",
+              "cost": 4,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35075",
+              "title": "Kessleroid",
+              "title_zh": "凯斯勒体",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "weyland-consortium",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "33061",
+              "title": "Maskirovka",
+              "title_zh": "伪装",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30063",
+              "title": "Pharos",
+              "title_zh": "大灯塔",
+              "pack": "sg",
+              "cost": 7,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "36060",
+              "title": "Tocsin",
+              "title_zh": "警钟",
+              "pack": "vp",
+              "cost": 8,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 15
+        }
+      ],
+      "api_votes": 12,
+      "api_favorites": 7,
+      "api_comments": 2
+    },
+    {
+      "uuid": "65508e51-0284-4a38-acf5-8e3903ad9305",
+      "url": "https://netrunnerdb.com/en/decklist/65508e51-0284-4a38-acf5-8e3903ad9305/maximum-shaper-nonsense-7-2-in-tournaments-",
+      "title": "Maximum Shaper Nonsense (7-2 in tournaments)",
+      "identity_title": "Arissana Rocha Nahu: Street Artist",
+      "identity_code": "34020",
+      "author": "Athlici",
+      "author_url": "https://netrunnerdb.com/en/profile/53626/Athlici",
+      "reputation": "598",
+      "votes": 12,
+      "favorites": 6,
+      "comments": 1,
+      "faction": "shaper",
+      "side": "runner",
+      "event": "2026 Accelerated Meta Test",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-26T01:13:47+00:00",
+      "identity_zh": "阿里萨娜·罗查·纳胡: 街头艺术家",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Shaper",
+      "faction_color": "#22a05a",
+      "n_cards": 46,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 49,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "30020",
+              "title": "Creative Commission",
+              "title_zh": "创作委托",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33022",
+              "title": "Deep Dive",
+              "title_zh": "深潜",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 5,
+              "qty": 3
+            },
+            {
+              "code": "35025",
+              "title": "Illumination",
+              "title_zh": "映照",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "shaper",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "35026",
+              "title": "Ritual",
+              "title_zh": "仪式",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34086",
+              "title": "Spree",
+              "title_zh": "狂欢",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 17
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "30022",
+              "title": "DZMZ Optimizer",
+              "title_zh": "DZMZ优化器",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30023",
+              "title": "Pantograph",
+              "title_zh": "缩放仪",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "26085",
+              "title": "Simulchip",
+              "title_zh": "模拟芯片",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "35030",
+              "title": "Chromatophores",
+              "title_zh": "色素细胞",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "26087",
+              "title": "Euler",
+              "title_zh": "欧拉",
+              "pack": "ur",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "33071",
+              "title": "Hush",
+              "title_zh": "消音",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "34091",
+              "title": "Muse",
+              "title_zh": "缪斯",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 4,
+              "qty": 3
+            },
+            {
+              "code": "34082",
+              "title": "Physarum Entangler",
+              "title_zh": "纠缠绒泡菌",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "34025",
+              "title": "Pichação",
+              "title_zh": "极限涂鸦",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "33027",
+              "title": "Propeller",
+              "title_zh": "螺旋桨",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "35009",
+              "title": "Rising Tide",
+              "title_zh": "暗潮汹涌",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            }
+          ],
+          "count": 14
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "33092",
+              "title": "Dr. Nuka Vrolyck",
+              "title_zh": "努卡·弗罗丽克博士",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33029",
+              "title": "Environmental Testing",
+              "title_zh": "环境测试",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "34008",
+              "title": "Hannah \"Wheels\" Pilintra",
+              "title_zh": "汉娜·“驭手”·皮林特拉",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "27001",
+              "title": "Mystic Maemi",
+              "title_zh": "秘法师鸣蝉",
+              "pack": "urbp",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "34029",
+              "title": "Urban Art Vernissage",
+              "title_zh": "城市艺术预展日",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 1
+            }
+          ],
+          "count": 10
+        }
+      ],
+      "api_votes": 12,
+      "api_favorites": 6,
+      "api_comments": 1
+    },
+    {
+      "uuid": "f09ca032-43d2-442f-86b5-36e7cc2b8e07",
+      "url": "https://netrunnerdb.com/en/decklist/f09ca032-43d2-442f-86b5-36e7cc2b8e07/boomkin-bonker-taib-vs-scrubs-showmatch",
+      "title": "Boomkin Bonker - TAIB vs Scrubs showmatch",
+      "identity_title": "NBN: Reality Plus",
+      "identity_code": "30051",
+      "author": "koga",
+      "author_url": "https://netrunnerdb.com/en/profile/4307/koga",
+      "reputation": "4539",
+      "votes": 9,
+      "favorites": 5,
+      "comments": 5,
+      "faction": "nbn",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-23T11:26:41+00:00",
+      "identity_zh": "网际传媒: 身临其境",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "NBN",
+      "faction_color": "#eab308",
+      "n_cards": 44,
+      "agenda_points": 18,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 42,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "36066",
+              "title": "Let Them Dream",
+              "title_zh": "让他们做个美梦",
+              "pack": "vp",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "34049",
+              "title": "Oracle Thinktank",
+              "title_zh": "神谕智库",
+              "pack": "tai",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30068",
+              "title": "Orbital Superiority",
+              "title_zh": "轨道压制",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30052",
+              "title": "Tomorrowʼs Headline",
+              "title_zh": "明日头条",
+              "pack": "sg",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "36047",
+              "title": "Witch Hunt",
+              "title_zh": "猎巫",
+              "pack": "vp",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 10
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35039",
+              "title": "Humanoid Resources",
+              "title_zh": "仿生人力资源",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "30058",
+              "title": "AMAZE Amusements",
+              "title_zh": "惊奇迷乐园",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34120",
+              "title": "The Holo Man",
+              "title_zh": "全息人",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 3
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "35065",
+              "title": "Bigger Picture",
+              "title_zh": "广阔视野",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "34055",
+              "title": "Oppo Research",
+              "title_zh": "竞对调研",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30056",
+              "title": "Predictive Planogram",
+              "title_zh": "消费预测智慧商城",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "33119",
+              "title": "Shipment from Vladisibirsk",
+              "title_zh": "符拉迪西比尔斯克的货物",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34056",
+              "title": "Your Digital Life",
+              "title_zh": "你的数字生活",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 15
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "30063",
+              "title": "Pharos",
+              "title_zh": "大灯塔",
+              "pack": "sg",
+              "cost": 7,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "30055",
+              "title": "Ping",
+              "title_zh": "PING",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "36030",
+              "title": "Sleipnir",
+              "title_zh": "斯莱泼尼尔",
+              "pack": "vp",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "34053",
+              "title": "Starlit Knight",
+              "title_zh": "星夜骑士",
+              "pack": "tai",
+              "cost": 5,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30074",
+              "title": "Whitespace",
+              "title_zh": "空白",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 11
+        }
+      ],
+      "api_votes": 9,
+      "api_favorites": 5,
+      "api_comments": 5
+    },
+    {
+      "uuid": "df36de7c-fb07-4bfd-b861-a41eb3bef370",
+      "url": "https://netrunnerdb.com/en/decklist/df36de7c-fb07-4bfd-b861-a41eb3bef370/force-of-rivendell",
+      "title": "Force of Rivendell",
+      "identity_title": "Issuaq Adaptics: Sustaining Diversity",
+      "identity_code": "33104",
+      "author": "bratarro",
+      "author_url": "https://netrunnerdb.com/en/profile/38458/bratarro",
+      "reputation": "52",
+      "votes": 4,
+      "favorites": 1,
+      "comments": 0,
+      "faction": "jinteki",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-26T10:25:14+00:00",
+      "identity_zh": "伊雪克适应体: 维持多样性",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Jinteki",
+      "faction_color": "#e5484d",
+      "n_cards": 49,
+      "agenda_points": 20,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 14,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "34040",
+              "title": "Fujii Asset Retrieval",
+              "title_zh": "藤井资产回收",
+              "pack": "tai",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30044",
+              "title": "Longevity Serum",
+              "title_zh": "长生精华液",
+              "pack": "sg",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "30069",
+              "title": "Send a Message",
+              "title_zh": "以儆效尤",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "33041",
+              "title": "Bladderwort",
+              "title_zh": "狸藻",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35050",
+              "title": "Byte!",
+              "title_zh": "0交1",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34108",
+              "title": "Cohort Guidance Program",
+              "title_zh": "追随者指导项目",
+              "pack": "rwr",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "26107",
+              "title": "Prāna Condenser",
+              "title_zh": "真气冷凝器",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "30045",
+              "title": "Urtica Cipher",
+              "title_zh": "荨麻暗码",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 18
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "36053",
+              "title": "Flood the Market",
+              "title_zh": "涌入市场",
+              "pack": "vp",
+              "cost": 3,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 2,
+              "inf": 3
+            },
+            {
+              "code": "26036",
+              "title": "Fully Operational",
+              "title_zh": "满载运行",
+              "pack": "df",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2,
+              "inf": 3
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "34045",
+              "title": "Mindscaping",
+              "title_zh": "心灵重塑",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "34042",
+              "title": "Attini",
+              "title_zh": "切叶蚁",
+              "pack": "tai",
+              "cost": 6,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35052",
+              "title": "Empiricist",
+              "title_zh": "经验主义者",
+              "pack": "elev",
+              "cost": 7,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "26109",
+              "title": "Konjin",
+              "title_zh": "金神",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34044",
+              "title": "Tatu-Bola",
+              "title_zh": "三带犰狳",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33109",
+              "title": "Vampyronassa",
+              "title_zh": "陷阱幽灵蛸",
+              "pack": "ph",
+              "cost": 7,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 12
+        }
+      ],
+      "api_votes": 4,
+      "api_favorites": 1,
+      "api_comments": 0
+    },
+    {
+      "uuid": "1f073bef-b541-49a8-be09-5b481a798070",
+      "url": "https://netrunnerdb.com/en/decklist/1f073bef-b541-49a8-be09-5b481a798070/rush-3rd-whimsy-ctk-",
+      "title": "Rush+ (3rd @ Whimsy CTK)",
+      "identity_title": "NBN: Reality Plus",
+      "identity_code": "30051",
+      "author": "lunari",
+      "author_url": "https://netrunnerdb.com/en/profile/17321/lunari",
+      "reputation": "2041",
+      "votes": 3,
+      "favorites": 0,
+      "comments": 0,
+      "faction": "nbn",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-24T09:51:01+00:00",
+      "identity_zh": "网际传媒: 身临其境",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "NBN",
+      "faction_color": "#eab308",
+      "n_cards": 44,
+      "agenda_points": 18,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 9,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "33049",
+              "title": "Artificial Cryptocrash",
+              "title_zh": "币圈洗盘",
+              "pack": "ms",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "33112",
+              "title": "Freedom of Information",
+              "title_zh": "信息自由",
+              "pack": "ph",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "36066",
+              "title": "Let Them Dream",
+              "title_zh": "让他们做个美梦",
+              "pack": "vp",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "30052",
+              "title": "Tomorrowʼs Headline",
+              "title_zh": "明日头条",
+              "pack": "sg",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "36047",
+              "title": "Witch Hunt",
+              "title_zh": "猎巫",
+              "pack": "vp",
+              "cost": null,
+              "faction": "nbn",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35039",
+              "title": "Humanoid Resources",
+              "title_zh": "仿生人力资源",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3
+            }
+          ],
+          "count": 6
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "35065",
+              "title": "Bigger Picture",
+              "title_zh": "广阔视野",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "34055",
+              "title": "Oppo Research",
+              "title_zh": "竞对调研",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34062",
+              "title": "Pivot",
+              "title_zh": "转变策略",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "30056",
+              "title": "Predictive Planogram",
+              "title_zh": "消费预测智慧商城",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30040",
+              "title": "Seamless Launch",
+              "title_zh": "无瑕发布会",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "33119",
+              "title": "Shipment from Vladisibirsk",
+              "title_zh": "符拉迪西比尔斯克的货物",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "nbn",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "34056",
+              "title": "Your Digital Life",
+              "title_zh": "你的数字生活",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 18
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "35079",
+              "title": "Flyswatter",
+              "title_zh": "苍蝇拍",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33053",
+              "title": "Mestnichestvo",
+              "title_zh": "门第选官制",
+              "pack": "ms",
+              "cost": 5,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30055",
+              "title": "Ping",
+              "title_zh": "PING",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33117",
+              "title": "Unsmiling Tsarevna",
+              "title_zh": "不会笑的查瑞芙娜",
+              "pack": "ph",
+              "cost": 4,
+              "faction": "nbn",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30074",
+              "title": "Whitespace",
+              "title_zh": "空白",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 11
+        }
+      ],
+      "api_votes": 3,
+      "api_favorites": 0,
+      "api_comments": 0
+    },
+    {
+      "uuid": "4af03703-2ec8-4677-92c5-e00b837433b4",
+      "url": "https://netrunnerdb.com/en/decklist/4af03703-2ec8-4677-92c5-e00b837433b4/no-thoughts-head-empty",
+      "title": "No Thoughts, Head Empty",
+      "identity_title": "Esâ Afontov: Eco-Insurrectionist",
+      "identity_code": "33001",
+      "author": "Meta17",
+      "author_url": "https://netrunnerdb.com/en/profile/58036/Meta17",
+      "reputation": "2",
+      "votes": 1,
+      "favorites": 0,
+      "comments": 2,
+      "faction": "anarch",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-24T16:26:12+00:00",
+      "identity_zh": "艾萨·阿方托夫: 生态起义者",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Anarch",
+      "faction_color": "#e08b0c",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 5,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "33002",
+              "title": "Chastushka",
+              "title_zh": "恰斯图什卡",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 4,
+              "qty": 2
+            },
+            {
+              "code": "30020",
+              "title": "Creative Commission",
+              "title_zh": "创作委托",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "33066",
+              "title": "Finality",
+              "title_zh": "终局",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33067",
+              "title": "Katorga Breakout",
+              "title_zh": "卡托加脱逃",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "33068",
+              "title": "Raindrops Cut Stone",
+              "title_zh": "滴水穿石",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33003",
+              "title": "Running Hot",
+              "title_zh": "过热运行",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33004",
+              "title": "Steelskin Scarring",
+              "title_zh": "钢肤疤痕",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34001",
+              "title": "Strike Fund",
+              "title_zh": "罢工基金",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "34002",
+              "title": "The Price",
+              "title_zh": "代价",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30002",
+              "title": "Wildcat Strike",
+              "title_zh": "野猫罢工",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            }
+          ],
+          "count": 26
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "33005",
+              "title": "Ghosttongue",
+              "title_zh": "幽灵之舌",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33006",
+              "title": "Marrow",
+              "title_zh": "骨髓",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "33070",
+              "title": "Abaasy",
+              "title_zh": "阿巴契",
+              "pack": "ph",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "33007",
+              "title": "Begemot",
+              "title_zh": "别格莫特",
+              "pack": "ms",
+              "cost": 5,
+              "faction": "anarch",
+              "faction_cost": 4,
+              "qty": 1
+            },
+            {
+              "code": "30004",
+              "title": "Botulus",
+              "title_zh": "肉毒杆菌",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30007",
+              "title": "Fermenter",
+              "title_zh": "发酵罐",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "35009",
+              "title": "Rising Tide",
+              "title_zh": "暗潮汹涌",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            }
+          ],
+          "count": 10
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "33092",
+              "title": "Dr. Nuka Vrolyck",
+              "title_zh": "努卡·弗罗丽克博士",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "36007",
+              "title": "Nurse Hạnh",
+              "title_zh": "幸护士",
+              "pack": "vp",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            }
+          ],
+          "count": 4
+        }
+      ],
+      "api_votes": 1,
+      "api_favorites": 0,
+      "api_comments": 2
+    },
+    {
+      "uuid": "af1af7ea-6f81-49dc-8ebc-687a7f696c52",
+      "url": "https://netrunnerdb.com/en/decklist/af1af7ea-6f81-49dc-8ebc-687a7f696c52/purple-snake-fa-mirrormorph",
+      "title": "Purple Snake FA MirrorMorph",
+      "identity_title": "MirrorMorph: Endless Iteration",
+      "identity_code": "26031",
+      "author": "hundreds",
+      "author_url": "https://netrunnerdb.com/en/profile/51080/hundreds",
+      "reputation": "4",
+      "votes": 1,
+      "favorites": 0,
+      "comments": 0,
+      "faction": "haas-bioroid",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-25T19:45:34+00:00",
+      "identity_zh": "幻镜所: 无尽迭代",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Haas-Bioroid",
+      "faction_color": "#8b5cf6",
+      "n_cards": 49,
+      "agenda_points": 20,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 3,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "36066",
+              "title": "Let Them Dream",
+              "title_zh": "让他们做个美梦",
+              "pack": "vp",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "33032",
+              "title": "Midnight-3 Arcology",
+              "title_zh": "午夜-3型生态屋",
+              "pack": "ms",
+              "cost": null,
+              "faction": "haas-bioroid",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35038",
+              "title": "Project Ingatan",
+              "title_zh": "忆存计划",
+              "pack": "elev",
+              "cost": null,
+              "faction": "haas-bioroid",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "33031",
+              "title": "Élivágar Bifurcation",
+              "title_zh": "埃利伐加尔分岔",
+              "pack": "ms",
+              "cost": null,
+              "faction": "haas-bioroid",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 11
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "26098",
+              "title": "Bass CH1R180G4",
+              "title_zh": "巴斯 7里8加",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            }
+          ],
+          "count": 4
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "33038",
+              "title": "Big Deal",
+              "title_zh": "大手笔",
+              "pack": "ms",
+              "cost": 17,
+              "faction": "haas-bioroid",
+              "faction_cost": 5,
+              "qty": 2
+            },
+            {
+              "code": "30064",
+              "title": "Government Subsidy",
+              "title_zh": "政府补贴",
+              "pack": "sg",
+              "cost": 10,
+              "faction": "weyland-consortium",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "34037",
+              "title": "Greasing the Palm",
+              "title_zh": "隐蔽行贿",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30048",
+              "title": "Hansei Review",
+              "title_zh": "自我反省",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35077",
+              "title": "Key Performance Indicators",
+              "title_zh": "关键绩效指标",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "35043",
+              "title": "Nanomanagement",
+              "title_zh": "纳米级管控",
+              "pack": "elev",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 4,
+              "qty": 3
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30041",
+              "title": "Sprint",
+              "title_zh": "疾跑",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "haas-bioroid",
+              "faction_cost": 1,
+              "qty": 3
+            }
+          ],
+          "count": 22
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "30038",
+              "title": "Ansel 1.0",
+              "title_zh": "安塞尔1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30039",
+              "title": "Brân 1.0",
+              "title_zh": "布兰1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35079",
+              "title": "Flyswatter",
+              "title_zh": "苍蝇拍",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "26035",
+              "title": "Hagen",
+              "title_zh": "哈根",
+              "pack": "df",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "36030",
+              "title": "Sleipnir",
+              "title_zh": "斯莱泼尼尔",
+              "pack": "vp",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 12
+        }
+      ],
+      "api_votes": 1,
+      "api_favorites": 0,
+      "api_comments": 0
+    },
+    {
+      "uuid": "8c309f68-4ea1-4dc9-b182-492b43f22093",
+      "url": "https://netrunnerdb.com/en/decklist/8c309f68-4ea1-4dc9-b182-492b43f22093/new-corp-deck",
+      "title": "New Corp Deck",
+      "identity_title": "Haas-Bioroid: Precision Design",
+      "identity_code": "30035",
+      "author": "ludochris",
+      "author_url": "https://netrunnerdb.com/en/profile/60182/ludochris",
+      "reputation": "1",
+      "votes": 0,
+      "favorites": 0,
+      "comments": 1,
+      "faction": "haas-bioroid",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-29T06:51:19+00:00",
+      "identity_zh": "哈斯生化: 精密设计",
+      "format": "startup_maybe",
+      "format_confident": false,
+      "faction_name": "Haas-Bioroid",
+      "faction_color": "#8b5cf6",
+      "n_cards": 42,
+      "agenda_points": 18,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 1,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "30036",
+              "title": "Luminal Transubstantiation",
+              "title_zh": "光脑体变",
+              "pack": "sg",
+              "cost": null,
+              "faction": "haas-bioroid",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "30067",
+              "title": "Offworld Office",
+              "title_zh": "地外办公室",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30068",
+              "title": "Orbital Superiority",
+              "title_zh": "轨道压制",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "30069",
+              "title": "Send a Message",
+              "title_zh": "以儆效尤",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30070",
+              "title": "Superconducting Hub",
+              "title_zh": "超导枢纽",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "30037",
+              "title": "Nico Campaign",
+              "title_zh": "尼可营销计划",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30071",
+              "title": "Regolith Mining License",
+              "title_zh": "表岩屑开采许可",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "30045",
+              "title": "Urtica Cipher",
+              "title_zh": "荨麻暗码",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            }
+          ],
+          "count": 10
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "30050",
+              "title": "Anoetic Void",
+              "title_zh": "无明虚空",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "30042",
+              "title": "Manegarm Skunkworks",
+              "title_zh": "逐月狼秘密开发部",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 3
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "30056",
+              "title": "Predictive Planogram",
+              "title_zh": "消费预测智慧商城",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "30040",
+              "title": "Seamless Launch",
+              "title_zh": "无瑕发布会",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30041",
+              "title": "Sprint",
+              "title_zh": "疾跑",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "haas-bioroid",
+              "faction_cost": 1,
+              "qty": 3
+            }
+          ],
+          "count": 9
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "30038",
+              "title": "Ansel 1.0",
+              "title_zh": "安塞尔1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30039",
+              "title": "Brân 1.0",
+              "title_zh": "布兰1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "30046",
+              "title": "Diviner",
+              "title_zh": "卜卦者",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "30072",
+              "title": "Palisade",
+              "title_zh": "围栏",
+              "pack": "sg",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30073",
+              "title": "Tithe",
+              "title_zh": "什一税",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30074",
+              "title": "Whitespace",
+              "title_zh": "空白",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 11
+        }
+      ],
+      "api_votes": 0,
+      "api_favorites": 0,
+      "api_comments": 1
+    },
+    {
+      "uuid": "e475d4c8-4d1c-4a0f-a4d8-d48604f9aa1a",
+      "url": "https://netrunnerdb.com/en/decklist/e475d4c8-4d1c-4a0f-a4d8-d48604f9aa1a/seamless-lunch",
+      "title": "seamless lunch",
+      "identity_title": "Issuaq Adaptics: Sustaining Diversity",
+      "identity_code": "33104",
+      "author": "kambae",
+      "author_url": "https://netrunnerdb.com/en/profile/56248/kambae",
+      "reputation": "87",
+      "votes": 0,
+      "favorites": 0,
+      "comments": 1,
+      "faction": "jinteki",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-29T00:31:39+00:00",
+      "identity_zh": "伊雪克适应体: 维持多样性",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Jinteki",
+      "faction_color": "#e5484d",
+      "n_cards": 49,
+      "agenda_points": 21,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 1,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "34040",
+              "title": "Fujii Asset Retrieval",
+              "title_zh": "藤井资产回收",
+              "pack": "tai",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30069",
+              "title": "Send a Message",
+              "title_zh": "以儆效尤",
+              "pack": "sg",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "26063",
+              "title": "Vulnerability Audit",
+              "title_zh": "疏漏审计",
+              "pack": "df",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35050",
+              "title": "Byte!",
+              "title_zh": "0交1",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34107",
+              "title": "Charlotte Caçador",
+              "title_zh": "夏洛特·卡萨多尔",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30071",
+              "title": "Regolith Mining License",
+              "title_zh": "表岩屑开采许可",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            }
+          ],
+          "count": 11
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "30050",
+              "title": "Anoetic Void",
+              "title_zh": "无明虚空",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 4,
+              "qty": 2
+            },
+            {
+              "code": "27005",
+              "title": "La Costa Grid",
+              "title_zh": "拉科斯塔网阵",
+              "pack": "urbp",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "30048",
+              "title": "Hansei Review",
+              "title_zh": "自我反省",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "30075",
+              "title": "Hedge Fund",
+              "title_zh": "对冲基金",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30040",
+              "title": "Seamless Launch",
+              "title_zh": "无瑕发布会",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            }
+          ],
+          "count": 11
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "34042",
+              "title": "Attini",
+              "title_zh": "切叶蚁",
+              "pack": "tai",
+              "cost": 6,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30039",
+              "title": "Brân 1.0",
+              "title_zh": "布兰1.0",
+              "pack": "sg",
+              "cost": 6,
+              "faction": "haas-bioroid",
+              "faction_cost": 2,
+              "qty": 3,
+              "inf": 2
+            },
+            {
+              "code": "34110",
+              "title": "Cloud Eater",
+              "title_zh": "食云者",
+              "pack": "rwr",
+              "cost": 10,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "35052",
+              "title": "Empiricist",
+              "title_zh": "经验主义者",
+              "pack": "elev",
+              "cost": 7,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "36040",
+              "title": "Knowledge Seeker",
+              "title_zh": "求知者",
+              "pack": "vp",
+              "cost": 5,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "36041",
+              "title": "Lionsmane",
+              "title_zh": "狮鬃水母",
+              "pack": "vp",
+              "cost": 6,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34044",
+              "title": "Tatu-Bola",
+              "title_zh": "三带犰狳",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 15
+        }
+      ],
+      "api_votes": 0,
+      "api_favorites": 0,
+      "api_comments": 1
+    },
+    {
+      "uuid": "501929ac-8f25-48ff-95a4-f6597ac22b4d",
+      "url": "https://netrunnerdb.com/en/decklist/501929ac-8f25-48ff-95a4-f6597ac22b4d/pack-no-free-lunch-3rd-whimsy-ctk-",
+      "title": "Pack No Free Lunch (3rd @ Whimsy CTK)",
+      "identity_title": "Virtual Intelligence, P.I.: “You Can Call Me Vic”",
+      "identity_code": "36009",
+      "author": "lunari",
+      "author_url": "https://netrunnerdb.com/en/profile/17321/lunari",
+      "reputation": "2041",
+      "votes": 0,
+      "favorites": 0,
+      "comments": 1,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "",
+      "rotation": "",
+      "date": "2026-11-24T09:50:53+00:00",
+      "identity_zh": "虚拟智能私家侦探: “你可以叫我维克”",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 1,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "34030",
+              "title": "Bahia Bands",
+              "title_zh": "巴伊亚手环",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "neutral-runner",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "26074",
+              "title": "Bravado",
+              "title_zh": "虚张声势",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35014",
+              "title": "Clean Getaway",
+              "title_zh": "利落脱身",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33013",
+              "title": "Pinhole Threading",
+              "title_zh": "穿针引线",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "01050",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "core",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3
+            }
+          ],
+          "count": 16
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "34022",
+              "title": "AirbladeX (JSRF Ed.)",
+              "title_zh": "天空之刃X（街头涂鸦未来版）",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "26075",
+              "title": "Boomerang",
+              "title_zh": "回力镖",
+              "pack": "ur",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "34014",
+              "title": "Hermes",
+              "title_zh": "赫耳墨斯",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33078",
+              "title": "WAKE Implant v2A-JRJ",
+              "title_zh": "尾迹植入体v2A-JRJ",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "30015",
+              "title": "Carmen",
+              "title_zh": "卡门",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "33017",
+              "title": "Cezve",
+              "title_zh": "土耳其咖啡壶",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "34015",
+              "title": "Curupira",
+              "title_zh": "库鲁皮拉",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "33018",
+              "title": "Revolver",
+              "title_zh": "左轮手枪",
+              "pack": "ms",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "34018",
+              "title": "Shibboleth",
+              "title_zh": "示播列",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 8
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "26094",
+              "title": "Daily Casts",
+              "title_zh": "每日播报",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "33092",
+              "title": "Dr. Nuka Vrolyck",
+              "title_zh": "努卡·弗罗丽克博士",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "26095",
+              "title": "DreamNet",
+              "title_zh": "梦网",
+              "pack": "ur",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "26007",
+              "title": "Fencer Fueno",
+              "title_zh": "剑术师弗恩诺",
+              "pack": "df",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "27001",
+              "title": "Mystic Maemi",
+              "title_zh": "秘法师鸣蝉",
+              "pack": "urbp",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1,
+              "inf": 2
+            },
+            {
+              "code": "26073",
+              "title": "Paladin Poemu",
+              "title_zh": "圣骑士诗梦",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            },
+            {
+              "code": "26018",
+              "title": "The Class Act",
+              "title_zh": "一流选手",
+              "pack": "df",
+              "cost": 4,
+              "faction": "criminal",
+              "faction_cost": 5,
+              "qty": 2
+            },
+            {
+              "code": "33010",
+              "title": "The Twinning",
+              "title_zh": "孪晶",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 1,
+              "inf": 3
+            }
+          ],
+          "count": 14
+        }
+      ],
+      "api_votes": 0,
+      "api_favorites": 0,
+      "api_comments": 1
+    },
+    {
+      "uuid": "d515d96a-d6a1-46d9-83c5-ff457862231a",
+      "url": "https://netrunnerdb.com/en/decklist/d515d96a-d6a1-46d9-83c5-ff457862231a/show-me-what-you-got",
+      "title": "Show Me What You Got",
+      "identity_title": "Zahya Sadeghi: Versatile Smuggler",
+      "identity_code": "30010",
+      "author": "the.rits",
+      "author_url": "https://netrunnerdb.com/en/profile/59957/the.rits",
+      "reputation": "1",
+      "votes": 0,
+      "favorites": 0,
+      "comments": 0,
+      "faction": "criminal",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-30T09:07:52+00:00",
+      "identity_zh": "扎赫亚·萨迪吉: 多才多艺的走私者",
+      "format": "startup_maybe",
+      "format_confident": false,
+      "faction_name": "Criminal",
+      "faction_color": "#3b82f6",
+      "n_cards": 49,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 40,
+      "score": 0,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "30028",
+              "title": "Jailbreak",
+              "title_zh": "越狱",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35016",
+              "title": "Maintenance Access",
+              "title_zh": "检修通道",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30011",
+              "title": "Mutual Favor",
+              "title_zh": "互惠互利",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "30029",
+              "title": "Overclock",
+              "title_zh": "超频",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36012",
+              "title": "Tailgate",
+              "title_zh": "尾随",
+              "pack": "vp",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 2
+            }
+          ],
+          "count": 17
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "35018",
+              "title": "Detente",
+              "title_zh": "共济",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30013",
+              "title": "Docklands Pass",
+              "title_zh": "码头区通行证",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35019",
+              "title": "Maglectric Rapid (748 Mod)",
+              "title_zh": "磁电迅雷(748式改)",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30014",
+              "title": "Pennyshaver",
+              "title_zh": "便士刮刀",
+              "pack": "sg",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 3,
+              "qty": 2
+            }
+          ],
+          "count": 11
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "30015",
+              "title": "Carmen",
+              "title_zh": "卡门",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "30024",
+              "title": "Conduit",
+              "title_zh": "灵媒",
+              "pack": "sg",
+              "cost": 4,
+              "faction": "shaper",
+              "faction_cost": 4,
+              "qty": 2,
+              "inf": 4
+            },
+            {
+              "code": "35031",
+              "title": "Devadatta Drone",
+              "title_zh": "提婆达多雄蜂",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "30008",
+              "title": "Leech",
+              "title_zh": "水蛭",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 2,
+              "inf": 1
+            },
+            {
+              "code": "30016",
+              "title": "Marjanah",
+              "title_zh": "玛雅娜",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "30032",
+              "title": "Mayfly",
+              "title_zh": "蜉蝣",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "35020",
+              "title": "Sang Kancil",
+              "title_zh": "百灵鹿",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 13
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "35022",
+              "title": "Open Market",
+              "title_zh": "自由市场",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "criminal",
+              "faction_cost": 2,
+              "qty": 2
+            },
+            {
+              "code": "35034",
+              "title": "Side Hustle",
+              "title_zh": "外快",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "30027",
+              "title": "Telework Contract",
+              "title_zh": "远程工作合约",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "shaper",
+              "faction_cost": 2,
+              "qty": 2,
+              "inf": 2
+            },
+            {
+              "code": "30034",
+              "title": "Verbal Plasticity",
+              "title_zh": "口才再塑",
+              "pack": "sg",
+              "cost": 3,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 8
+        }
+      ],
+      "api_votes": 0,
+      "api_favorites": 0,
+      "api_comments": 0
+    },
+    {
+      "uuid": "42ac1023-04fa-4578-b4b5-28beb273335c",
+      "url": "https://netrunnerdb.com/en/decklist/42ac1023-04fa-4578-b4b5-28beb273335c/succulent-chinese-meal-2-1-madison-ctk-",
+      "title": "Succulent Chinese Meal (2-1 @ Madison CTK)",
+      "identity_title": "AU Co.: The Gold Standard in Clones",
+      "identity_code": "35046",
+      "author": "zamn24",
+      "author_url": "https://netrunnerdb.com/en/profile/53494/zamn24",
+      "reputation": "191",
+      "votes": 13,
+      "favorites": 6,
+      "comments": 1,
+      "faction": "jinteki",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-22T00:07:55+00:00",
+      "identity_zh": "傲金公司: 克隆体的黄金标准",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Jinteki",
+      "faction_color": "#e5484d",
+      "n_cards": 49,
+      "agenda_points": 20,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 52,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "34040",
+              "title": "Fujii Asset Retrieval",
+              "title_zh": "藤井资产回收",
+              "pack": "tai",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36066",
+              "title": "Let Them Dream",
+              "title_zh": "让他们做个美梦",
+              "pack": "vp",
+              "cost": null,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "30044",
+              "title": "Longevity Serum",
+              "title_zh": "长生精华液",
+              "pack": "sg",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33040",
+              "title": "Regenesis",
+              "title_zh": "二度起源",
+              "pack": "ms",
+              "cost": null,
+              "faction": "jinteki",
+              "faction_cost": 0,
+              "qty": 3
+            }
+          ],
+          "count": 10
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "33041",
+              "title": "Bladderwort",
+              "title_zh": "狸藻",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35050",
+              "title": "Byte!",
+              "title_zh": "0交1",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34108",
+              "title": "Cohort Guidance Program",
+              "title_zh": "追随者指导项目",
+              "pack": "rwr",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "36038",
+              "title": "Esca",
+              "title_zh": "拟饵",
+              "pack": "vp",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "33114",
+              "title": "Gaslight",
+              "title_zh": "煤气灯下",
+              "pack": "ph",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            },
+            {
+              "code": "35051",
+              "title": "Phật Gioan Baotixita",
+              "title_zh": "释·觉安·保谛西塔",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 4,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "30045",
+              "title": "Urtica Cipher",
+              "title_zh": "荨麻暗码",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 21
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "33064",
+              "title": "Mutually Assured Destruction",
+              "title_zh": "共同毁灭原则",
+              "pack": "ms",
+              "cost": 4,
+              "faction": "weyland-consortium",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "35043",
+              "title": "Nanomanagement",
+              "title_zh": "纳米级管控",
+              "pack": "elev",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "35081",
+              "title": "Petty Cash",
+              "title_zh": "零用现金",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36044",
+              "title": "Unleash",
+              "title_zh": "释放",
+              "pack": "vp",
+              "cost": 0,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 2
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "33043",
+              "title": "Anemone",
+              "title_zh": "海葵",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "35079",
+              "title": "Flyswatter",
+              "title_zh": "苍蝇拍",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "34043",
+              "title": "Phoneutria",
+              "title_zh": "游走蛛",
+              "pack": "tai",
+              "cost": 4,
+              "faction": "jinteki",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "35054",
+              "title": "Semak-samun",
+              "title_zh": "灌木丛",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 2
+            },
+            {
+              "code": "36042",
+              "title": "Vicsek",
+              "title_zh": "维切克",
+              "pack": "vp",
+              "cost": 2,
+              "faction": "jinteki",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "30074",
+              "title": "Whitespace",
+              "title_zh": "空白",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            }
+          ],
+          "count": 11
+        }
+      ],
+      "api_votes": 13,
+      "api_favorites": 6,
+      "api_comments": 1
+    },
+    {
+      "uuid": "58c1c134-d80d-49c8-9156-022d112a850f",
+      "url": "https://netrunnerdb.com/en/decklist/58c1c134-d80d-49c8-9156-022d112a850f/spicy-twink-shipping",
+      "title": "Spicy Twink Shipping",
+      "identity_title": "Ob Superheavy Logistics: Extract. Export. Excel.",
+      "identity_code": "33057",
+      "author": "maddiematics",
+      "author_url": "https://netrunnerdb.com/en/profile/719/maddiematics",
+      "reputation": "45",
+      "votes": 7,
+      "favorites": 5,
+      "comments": 4,
+      "faction": "weyland-consortium",
+      "side": "corp",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-23T03:42:43+00:00",
+      "identity_zh": "鄂毕超重型物流: 采出 运出 杰出",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Weyland",
+      "faction_color": "#0e9f8a",
+      "n_cards": 49,
+      "agenda_points": 20,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 35,
+      "groups": [
+        {
+          "type": "agenda",
+          "label_zh": "议案",
+          "label_en": "Agenda",
+          "items": [
+            {
+              "code": "30060",
+              "title": "Above the Law",
+              "title_zh": "凌驾法律",
+              "pack": "sg",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "33058",
+              "title": "Azef Protocol",
+              "title_zh": "阿泽夫协议",
+              "pack": "ms",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "34122",
+              "title": "Eminent Domain",
+              "title_zh": "土地征用权",
+              "pack": "rwr",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "35070",
+              "title": "Greenmail",
+              "title_zh": "绿票讹诈",
+              "pack": "elev",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "36056",
+              "title": "Sacrifice Zone Expansion",
+              "title_zh": "牺牲区扩张",
+              "pack": "vp",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 2
+            },
+            {
+              "code": "34057",
+              "title": "Slash and Burn Agriculture",
+              "title_zh": "刀耕火种",
+              "pack": "tai",
+              "cost": null,
+              "faction": "weyland-consortium",
+              "faction_cost": 0,
+              "qty": 2
+            }
+          ],
+          "count": 12
+        },
+        {
+          "type": "asset",
+          "label_zh": "资产",
+          "label_en": "Asset",
+          "items": [
+            {
+              "code": "35072",
+              "title": "Anthill Excavation Contract",
+              "title_zh": "蚁丘挖掘合约",
+              "pack": "elev",
+              "cost": 3,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33122",
+              "title": "Hostile Architecture",
+              "title_zh": "不友好建筑",
+              "pack": "ph",
+              "cost": 5,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "35051",
+              "title": "Phật Gioan Baotixita",
+              "title_zh": "释·觉安·保谛西塔",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "jinteki",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "30071",
+              "title": "Regolith Mining License",
+              "title_zh": "表岩屑开采许可",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "30053",
+              "title": "Spin Doctor",
+              "title_zh": "舆论操盘手",
+              "pack": "sg",
+              "cost": 0,
+              "faction": "nbn",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "33059",
+              "title": "Svyatogor Excavator",
+              "title_zh": "斯维亚托戈尔号挖掘机",
+              "pack": "ms",
+              "cost": 0,
+              "faction": "weyland-consortium",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "34130",
+              "title": "The Powers That Be",
+              "title_zh": "当权者",
+              "pack": "rwr",
+              "cost": 1,
+              "faction": "neutral-corp",
+              "faction_cost": 1,
+              "qty": 1,
+              "inf": 1
+            }
+          ],
+          "count": 16
+        },
+        {
+          "type": "upgrade",
+          "label_zh": "升级",
+          "label_en": "Upgrade",
+          "items": [
+            {
+              "code": "34063",
+              "title": "Angelique Garza Correa",
+              "title_zh": "安吉丽克·加尔萨·科雷亚",
+              "pack": "tai",
+              "cost": 0,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 1
+            },
+            {
+              "code": "33102",
+              "title": "Djupstad Grid",
+              "title_zh": "久普斯塔德网阵",
+              "pack": "ph",
+              "cost": 4,
+              "faction": "haas-bioroid",
+              "faction_cost": 4,
+              "qty": 1,
+              "inf": 4
+            },
+            {
+              "code": "33047",
+              "title": "Mavirus",
+              "title_zh": "噬病毒体",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "jinteki",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            }
+          ],
+          "count": 5
+        },
+        {
+          "type": "operation",
+          "label_zh": "事务",
+          "label_en": "Operation",
+          "items": [
+            {
+              "code": "35078",
+              "title": "Measured Response",
+              "title_zh": "精准响应",
+              "pack": "elev",
+              "cost": 5,
+              "faction": "weyland-consortium",
+              "faction_cost": 4,
+              "qty": 3
+            }
+          ],
+          "count": 3
+        },
+        {
+          "type": "ice",
+          "label_zh": "防火墙",
+          "label_en": "ICE",
+          "items": [
+            {
+              "code": "26058",
+              "title": "Afshar",
+              "title_zh": "阿夫沙尔",
+              "pack": "df",
+              "cost": 3,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "33060",
+              "title": "Envelopment",
+              "title_zh": "包围",
+              "pack": "ms",
+              "cost": 5,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "36058",
+              "title": "Event Horizon",
+              "title_zh": "事件视界",
+              "pack": "vp",
+              "cost": 4,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "35075",
+              "title": "Kessleroid",
+              "title_zh": "凯斯勒体",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "weyland-consortium",
+              "faction_cost": 1,
+              "qty": 1
+            },
+            {
+              "code": "33061",
+              "title": "Maskirovka",
+              "title_zh": "伪装",
+              "pack": "ms",
+              "cost": 3,
+              "faction": "weyland-consortium",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33062",
+              "title": "Stavka",
+              "title_zh": "最高统帅部",
+              "pack": "ms",
+              "cost": 4,
+              "faction": "weyland-consortium",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "30074",
+              "title": "Whitespace",
+              "title_zh": "空白",
+              "pack": "sg",
+              "cost": 2,
+              "faction": "neutral-corp",
+              "faction_cost": 0,
+              "qty": 1
+            },
+            {
+              "code": "26125",
+              "title": "Winchester",
+              "title_zh": "温彻斯特",
+              "pack": "ur",
+              "cost": 4,
+              "faction": "weyland-consortium",
+              "faction_cost": 4,
+              "qty": 1
+            }
+          ],
+          "count": 13
+        }
+      ],
+      "api_votes": 7,
+      "api_favorites": 5,
+      "api_comments": 4
+    },
+    {
+      "uuid": "42b8bb31-bd62-4117-a814-3dcd3ed867b3",
+      "url": "https://netrunnerdb.com/en/decklist/42b8bb31-bd62-4117-a814-3dcd3ed867b3/bling-seb-is-new-meta-1st-at-ultimate-showdown-",
+      "title": "Bling Seb is new Meta! (1st at Ultimate Showdown)",
+      "identity_title": "Sebastião Souza Pessoa: Activist Organizer",
+      "identity_code": "34066",
+      "author": "Mortivor",
+      "author_url": "https://netrunnerdb.com/en/profile/26026/Mortivor",
+      "reputation": "404",
+      "votes": 19,
+      "favorites": 7,
+      "comments": 3,
+      "faction": "anarch",
+      "side": "runner",
+      "event": "",
+      "rotation": "Seventh Rotation",
+      "date": "2026-11-18T19:05:49+00:00",
+      "identity_zh": "塞巴斯蒂昂·索萨·佩索阿: 激进分子组织者",
+      "format": "standard",
+      "format_confident": false,
+      "faction_name": "Anarch",
+      "faction_color": "#e08b0c",
+      "n_cards": 45,
+      "agenda_points": 0,
+      "influence": 15,
+      "influence_limit": 15,
+      "min_deck_size": 45,
+      "score": 74,
+      "groups": [
+        {
+          "type": "event",
+          "label_zh": "事件",
+          "label_en": "Event",
+          "items": [
+            {
+              "code": "34068",
+              "title": "Privileged Access",
+              "title_zh": "特权访问",
+              "pack": "rwr",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "33068",
+              "title": "Raindrops Cut Stone",
+              "title_zh": "滴水穿石",
+              "pack": "ph",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "33004",
+              "title": "Steelskin Scarring",
+              "title_zh": "钢肤疤痕",
+              "pack": "ms",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34001",
+              "title": "Strike Fund",
+              "title_zh": "罢工基金",
+              "pack": "tai",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "30030",
+              "title": "Sure Gamble",
+              "title_zh": "胜券在握",
+              "pack": "sg",
+              "cost": 5,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 3
+            },
+            {
+              "code": "35017",
+              "title": "Transfer of Wealth",
+              "title_zh": "财富转移",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 4,
+              "qty": 3,
+              "inf": 4
+            }
+          ],
+          "count": 18
+        },
+        {
+          "type": "hardware",
+          "label_zh": "硬件",
+          "label_en": "Hardware",
+          "items": [
+            {
+              "code": "35006",
+              "title": "Bling",
+              "title_zh": "炫灵",
+              "pack": "elev",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "26068",
+              "title": "Devil Charm",
+              "title_zh": "恶魔护符",
+              "pack": "ur",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            }
+          ],
+          "count": 6
+        },
+        {
+          "type": "program",
+          "label_zh": "程序",
+          "label_en": "Program",
+          "items": [
+            {
+              "code": "34004",
+              "title": "Audrey v2",
+              "title_zh": "“吸血花”奥黛丽v2",
+              "pack": "tai",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 2
+            },
+            {
+              "code": "35007",
+              "title": "Gourmand",
+              "title_zh": "贪食者",
+              "pack": "elev",
+              "cost": 0,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "30008",
+              "title": "Leech",
+              "title_zh": "水蛭",
+              "pack": "sg",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 1
+            },
+            {
+              "code": "35009",
+              "title": "Rising Tide",
+              "title_zh": "暗潮汹涌",
+              "pack": "elev",
+              "cost": 1,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            }
+          ],
+          "count": 7
+        },
+        {
+          "type": "resource",
+          "label_zh": "资源",
+          "label_en": "Resource",
+          "items": [
+            {
+              "code": "34073",
+              "title": "Arruaceiras Crew",
+              "title_zh": "暴力团伙",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 3,
+              "qty": 3
+            },
+            {
+              "code": "34074",
+              "title": "Friend of a Friend",
+              "title_zh": "朋友的朋友",
+              "pack": "rwr",
+              "cost": 3,
+              "faction": "anarch",
+              "faction_cost": 1,
+              "qty": 3
+            },
+            {
+              "code": "34008",
+              "title": "Hannah \"Wheels\" Pilintra",
+              "title_zh": "汉娜·“驭手”·皮林特拉",
+              "pack": "tai",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 3
+            },
+            {
+              "code": "34075",
+              "title": "Manuel Lattes de Moura",
+              "title_zh": "曼纽尔·拿铁·德莫拉",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "anarch",
+              "faction_cost": 2,
+              "qty": 1
+            },
+            {
+              "code": "33020",
+              "title": "No Free Lunch",
+              "title_zh": "没有免费午餐定理",
+              "pack": "ms",
+              "cost": 0,
+              "faction": "criminal",
+              "faction_cost": 1,
+              "qty": 3,
+              "inf": 1
+            },
+            {
+              "code": "34095",
+              "title": "Valentina Ferreira Carvalho",
+              "title_zh": "瓦伦蒂娜·费雷拉·卡瓦略",
+              "pack": "rwr",
+              "cost": 2,
+              "faction": "neutral-runner",
+              "faction_cost": 0,
+              "qty": 1
+            }
+          ],
+          "count": 14
+        }
+      ],
+      "api_votes": 19,
+      "api_favorites": 7,
+      "api_comments": 3
+    }
+  ]
+}

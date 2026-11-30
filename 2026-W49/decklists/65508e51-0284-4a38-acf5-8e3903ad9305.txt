@@ -1,0 +1,36 @@
+;; title: Maximum Shaper Nonsense (7-2 in tournaments)
+;; identity-code: 34020
+;; notes: https://netrunnerdb.com/en/decklist/65508e51-0284-4a38-acf5-8e3903ad9305/maximum-shaper-nonsense-7-2-in-tournaments-
+
+Event (17)
+3x Creative Commission
+3x Deep Dive
+3x Illumination
+1x Pinhole Threading
+3x Ritual
+1x Spree
+3x Sure Gamble
+
+Hardware (5)
+1x DZMZ Optimizer
+1x Pantograph
+3x Simulchip
+
+Program (14)
+1x Chromatophores
+1x Euler
+1x Hush
+3x Muse
+1x Physarum Entangler
+2x Pichação
+3x Propeller
+1x Revolver
+1x Rising Tide
+
+Resource (10)
+3x Dr. Nuka Vrolyck
+3x Environmental Testing
+1x Fencer Fueno
+1x Hannah "Wheels" Pilintra
+1x Mystic Maemi
+1x Urban Art Vernissage

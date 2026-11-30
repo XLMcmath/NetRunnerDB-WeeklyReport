@@ -1,0 +1,34 @@
+;; title: Temple of Malady - TAIB vs Scrubs showmatch
+;; identity-code: 35001
+;; notes: https://netrunnerdb.com/en/decklist/8560d3d5-5aca-46ab-b67f-2bebddb2b63f/temple-of-malady-taib-vs-scrubs-showmatch
+
+Event (14)
+2x Pinhole Threading
+3x Raindrops Cut Stone
+3x Steelskin Scarring
+3x Strike Fund
+3x The Price
+
+Hardware (7)
+2x Buffer Drive
+2x Hermes
+2x Simulchip
+1x The Tungsten Tailor
+
+Program (12)
+2x Botulus
+2x Buzzsaw
+3x Fermenter
+1x Hantu
+1x Leech
+1x Revolver
+2x Rising Tide
+
+Resource (13)
+3x Daily Casts
+1x Fencer Fueno
+2x Lago Paranoá Shelter
+2x Paladin Poemu
+2x Stick and Poke
+2x The Twinning
+1x Trickster Taka

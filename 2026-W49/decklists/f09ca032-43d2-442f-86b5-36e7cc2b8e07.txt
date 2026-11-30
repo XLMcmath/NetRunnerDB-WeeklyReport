@@ -1,0 +1,33 @@
+;; title: Boomkin Bonker - TAIB vs Scrubs showmatch
+;; identity-code: 30051
+;; notes: https://netrunnerdb.com/en/decklist/f09ca032-43d2-442f-86b5-36e7cc2b8e07/boomkin-bonker-taib-vs-scrubs-showmatch
+
+Agenda (10)
+2x Let Them Dream
+2x Oracle Thinktank
+2x Orbital Superiority
+1x Tomorrowʼs Headline
+3x Witch Hunt
+
+Asset (5)
+2x Humanoid Resources
+3x Spin Doctor
+
+Upgrade (3)
+1x AMAZE Amusements
+2x The Holo Man
+
+Operation (15)
+2x Bigger Picture
+3x Oppo Research
+3x Petty Cash
+3x Predictive Planogram
+1x Shipment from Vladisibirsk
+3x Your Digital Life
+
+ICE (11)
+1x Pharos
+3x Ping
+3x Sleipnir
+2x Starlit Knight
+2x Whitespace
