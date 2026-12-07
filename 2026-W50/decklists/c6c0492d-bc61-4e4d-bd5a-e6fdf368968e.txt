@@ -1,0 +1,33 @@
+;; title: "Speedy" Devil [Okorina Münster 2026] (“Baklan” Bochkin
+;; identity-code: 35012
+;; notes: https://netrunnerdb.com/en/decklist/c6c0492d-bc61-4e4d-bd5a-e6fdf368968e/-speedy-devil-okorina-m-nster-2026-baklan-bochkin
+
+Event (21)
+2x Bahia Bands
+3x Bravado
+3x Carpe Diem
+3x Clean Getaway
+3x Lie Low
+1x Mutual Favor
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (7)
+3x Devil Charm
+1x Docklands Pass
+2x Hermes
+1x WAKE Implant v2A-JRJ
+
+Program (8)
+1x Carmen
+1x Cezve
+2x Curupira
+1x Laser Pointer
+1x Revolver
+2x Shibboleth
+
+Resource (9)
+1x Debbie "Downtown" Moreira
+2x Dr. Nuka Vrolyck
+3x No Free Lunch
+3x The Class Act

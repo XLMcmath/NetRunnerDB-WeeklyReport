@@ -1,0 +1,33 @@
+;; title: Trojan shuffle
+;; identity-code: 34020
+;; notes: https://netrunnerdb.com/en/decklist/ce0bd909-4853-4167-a6df-db4488cf72fa/trojan-shuffle
+
+Event (12)
+2x Creative Commission
+2x Illumination
+3x Pinhole Threading
+2x Spree
+3x Sure Gamble
+
+Hardware (10)
+2x Boomerang
+2x DZMZ Optimizer
+2x LilyPAD
+2x Simulchip
+2x T400 Memory Diamond
+
+Program (17)
+3x Chromatophores
+1x Conduit
+2x Leech
+2x Muse
+2x Physarum Entangler
+2x Pichação
+2x Stowaway
+3x Umbrella
+
+Resource (11)
+2x Dr. Nuka Vrolyck
+3x Environmental Testing
+3x The Artist
+3x Urban Art Vernissage

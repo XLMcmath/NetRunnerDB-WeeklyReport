@@ -1,0 +1,90 @@
+;; title: Violet Beauregarde (Another Monstrosity)
+;; identity-code: 30035
+;; notes: https://netrunnerdb.com/en/decklist/027488dd-eed7-4e83-b16a-1dbdb1fa353e/violet-beauregarde-another-monstrosity-
+
+Agenda (48)
+3x Aggressive Trendsetting
+3x Architect Deployment Test
+3x Let Them Dream
+3x Lightning Laboratory
+3x Megaprix Qualifier
+3x Midnight-3 Arcology
+3x Méliès City Luxury Line
+3x Ontological Dependence
+3x Orbital Superiority
+3x Project Ingatan
+3x Salvo Testing
+3x Send a Message
+3x Stegodon MK IV
+3x Superconducting Hub
+3x Vulnerability Audit
+3x Élivágar Bifurcation
+
+Asset (47)
+3x Bass CH1R180G4
+3x Calvin B4L3Y
+3x Cerebral Overwriter
+3x Humanoid Resources
+3x Nanoetching Matrix
+3x Nico Campaign
+3x Nightmare Archive
+3x Otto Campaign
+2x Phật Gioan Baotixita
+3x Refuge Campaign
+3x Synchrocyclotron
+3x Trieste Model Bioroids
+3x Vaporframe Fabricator
+3x Wage Workers
+3x Warm Reception
+3x Working Prototype
+
+Upgrade (23)
+2x Brasília Government Grid
+3x Cold Site Server
+3x Manegarm Skunkworks
+3x Mercia B4LL4RD
+3x Mr. Hendrik
+3x Perfect Recall
+3x Tranquility Home Grid
+3x Vovô Ozetti
+
+Operation (48)
+3x Active Policing
+3x Big Deal
+3x Caveat Emptor
+3x Corporate Hospitality
+3x Distributed Tracing
+3x Fully Operational
+3x Greasing the Palm
+3x Hypoxia
+3x Nanomanagement
+3x NEXT Activation Command
+3x realloc()
+3x Retirement Plan
+3x Scapenet
+3x Seamless Launch
+3x Sprint
+3x Top-Down Solutions
+
+ICE (63)
+3x Ablative Barrier
+3x Ansel 1.0
+3x Ansel 2.0
+3x Bloop
+3x Brân 1.0
+3x Bumi 1.0
+3x Drafter
+3x Echo
+3x Hagen
+3x Hákarl 1.0
+3x Jaguarundi
+3x Lycian Multi-Munition
+3x M.I.C.
+3x Pulse
+3x Reverb
+3x Scatter Field
+3x Sleipnir
+3x Sorocaban Blade
+3x Týr
+3x Vertigo
+3x Wave

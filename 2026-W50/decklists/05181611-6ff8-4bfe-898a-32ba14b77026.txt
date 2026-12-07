@@ -1,0 +1,35 @@
+;; title: Janked! (OKORINA, Lotus Haze)
+;; identity-code: 36036
+;; notes: https://netrunnerdb.com/en/decklist/05181611-6ff8-4bfe-898a-32ba14b77026/janked-okorina-lotus-haze-
+
+Agenda (8)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+2x Proprionegation
+1x Send a Message
+1x Sisyphus Protocol
+
+Asset (8)
+3x Charlotte Caçador
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (11)
+2x Anoetic Void
+3x Ganked!
+3x La Costa Grid
+3x Mitra Aman
+
+Operation (7)
+1x Hansei Review
+3x Hedge Fund
+3x Petty Cash
+
+ICE (15)
+2x Anemone
+3x Attini
+3x Brân 1.0
+1x Cloud Eater
+3x Empiricist
+1x Flyswatter
+2x Tatu-Bola

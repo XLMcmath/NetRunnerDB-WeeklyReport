@@ -1,0 +1,32 @@
+;; title: [eternal] Bricks💵 (1st, undefeated @OMM)
+;; identity-code: 22050
+;; notes: https://netrunnerdb.com/en/decklist/2c1af26c-9fe5-4bcc-b206-0e890f4322f1/-eternal-bricks-1st-undefeated-omm-
+
+Agenda (10)
+1x Above the Law
+3x Hostile Takeover
+3x Regulatory Capture
+3x The Basalt Spire
+
+Asset (6)
+3x Rashida Jaheem
+3x Spin Doctor
+
+Operation (20)
+1x Big Deal
+3x Consulting Visit
+1x Hard-Hitting News
+3x Hedge Fund
+2x High-Profile Target
+1x Midseason Replacements
+3x Scarcity of Resources
+3x Too Big to Fail
+3x Vulture Fund
+
+ICE (13)
+2x Border Control
+1x IP Block
+3x Mausolus
+3x Trebuchet
+3x Valentão
+1x Winchester

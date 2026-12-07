@@ -1,0 +1,35 @@
+;; title: [eternal] 👺Face Eternity👺 (1st, undefeated @OMM)
+;; identity-code: 33001
+;; notes: https://netrunnerdb.com/en/decklist/3a37a173-cfb0-406f-91a4-33bb717d685d/-eternal-face-eternity-1st-undefeated-omm-
+
+Event (30)
+3x Amped Up
+3x Chastushka
+2x I've Had Worse
+3x Inject
+1x Levy AR Lab Access
+3x Moshing
+3x Raindrops Cut Stone
+3x Rumor Mill
+3x Running Hot
+3x Steelskin Scarring
+3x Strike Fund
+
+Hardware (5)
+1x Brain Cage
+3x Ghosttongue
+1x Marrow
+
+Program (5)
+1x Aumakua
+1x Black Orchestra
+1x Keyhole
+1x MKUltra
+1x Paperclip
+
+Resource (10)
+3x Crowdfunding
+1x Nurse Hạnh
+2x PAD Tap
+1x Same Old Thing
+3x Tsakhia "Bankhar" Gantulga

@@ -1,0 +1,34 @@
+;; title: Spider Glacier: Unleashed
+;; identity-code: 34039
+;; notes: https://netrunnerdb.com/en/decklist/5f36c737-9f6d-431c-bd8e-a5e277c4ab88/spider-glacier-unleashed
+
+Agenda (7)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+3x Send a Message
+
+Asset (6)
+3x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (4)
+2x Mercia B4LL4RD
+2x Vovô Ozetti
+
+Operation (7)
+3x Hedge Fund
+1x Mutually Assured Destruction
+1x Simulation Reset
+2x Unleash
+
+ICE (25)
+3x Attini
+2x Bathynomus
+1x Cloud Eater
+3x Diviner
+3x Flyswatter
+3x Hafrún
+1x Konjin
+3x Phoneutria
+3x Tatu-Bola
+3x Vicsek

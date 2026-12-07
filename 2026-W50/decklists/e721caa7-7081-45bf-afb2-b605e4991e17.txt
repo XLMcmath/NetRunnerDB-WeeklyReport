@@ -1,0 +1,36 @@
+;; title: Milk of my Dreams [2nd@OKORINA Münster] (The Basalt Spire)
+;; identity-code: 25123
+;; notes: https://netrunnerdb.com/en/decklist/e721caa7-7081-45bf-afb2-b605e4991e17/milk-of-my-dreams-2nd-okorina-m-nster-the-basalt-spire-
+
+Agenda (9)
+1x Above the Law
+1x Let Them Dream
+3x Off the Books
+2x SDS Drone Deployment
+2x Slash and Burn Agriculture
+
+Asset (8)
+3x Anthill Excavation Contract
+2x Humanoid Resources
+3x Spin Doctor
+
+Upgrade (3)
+3x Tucana
+
+Operation (13)
+3x Hedge Fund
+2x Key Performance Indicators
+2x Measured Response
+2x Petty Cash
+1x Predictive Planogram
+3x Seamless Launch
+
+ICE (16)
+2x Afshar
+3x Event Horizon
+1x Flyswatter
+2x Flywheel
+1x Kessleroid
+2x Logjam
+3x Maskirovka
+2x Whitespace

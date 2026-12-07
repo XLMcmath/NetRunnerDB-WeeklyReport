@@ -1,0 +1,30 @@
+;; title: Reg Loup (0-2, 7th @ OC CA Ultra-Beginner-Friendly 2026 H1 C
+;; identity-code: 30001
+;; notes: https://netrunnerdb.com/en/decklist/1b623949-a4c3-41c3-9467-18fb6fb61e2c/reg-loup-0-2-7th-oc-ca-ultra-beginner-friendly-2026-h1-c
+
+Event (12)
+3x Pinhole Threading
+3x Raindrops Cut Stone
+3x Steelskin Scarring
+3x Sure Gamble
+
+Hardware (6)
+3x Gachapon
+2x Hermes
+1x The Tungsten Tailor
+
+Program (12)
+2x Buzzsaw
+2x Echelon
+3x Fermenter
+2x Gourmand
+1x Leech
+2x Rising Tide
+
+Resource (10)
+3x Daily Casts
+2x Dr. Nuka Vrolyck
+1x Fencer Fueno
+1x Paladin Poemu
+2x The Twinning
+1x Trickster Taka

@@ -1,0 +1,33 @@
+;; title: Dewi and the Drones 2:2 Reading GNK Dec 26
+;; identity-code: 35023
+;; notes: https://netrunnerdb.com/en/decklist/98ff8285-6482-4ca1-a4ce-d7309331e7f9/dewi-and-the-drones-2-2-reading-gnk-dec-26
+
+Event (14)
+1x Burner
+3x Creative Commission
+1x Finality
+3x Overclock
+1x Pinhole Threading
+2x Scrounge
+3x Spec Work
+
+Hardware (4)
+1x DZMZ Optimizer
+3x Simulchip
+
+Program (20)
+1x Azimat
+3x Coalescence
+3x Devadatta Drone
+3x Fermenter
+1x Gauss
+3x Mayfly
+1x Nanuq
+2x Read-Write Share
+3x Self-modifying Code
+
+Resource (7)
+1x Beatriz Friere Gonzalez
+3x Dr. Nuka Vrolyck
+1x Eru Ayase-Pessoa
+2x “Pretty” Mary da Silva

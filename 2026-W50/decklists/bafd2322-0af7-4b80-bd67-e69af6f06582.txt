@@ -1,0 +1,33 @@
+;; title: nobody has to drown! (1-2 @ Montreal H2 CTK)
+;; identity-code: 33095
+;; notes: https://netrunnerdb.com/en/decklist/bafd2322-0af7-4b80-bd67-e69af6f06582/nobody-has-to-drown-1-2-montreal-h2-ctk-
+
+Agenda (8)
+2x Aggressive Trendsetting
+3x Méliès City Luxury Line
+3x Send a Message
+
+Asset (16)
+2x Bladderwort
+3x Nico Campaign
+3x Nightmare Archive
+3x Regolith Mining License
+3x Spin Doctor
+2x Wage Workers
+
+Upgrade (2)
+2x Manegarm Skunkworks
+
+Operation (9)
+3x Fully Operational
+3x Hedge Fund
+3x Seamless Launch
+
+ICE (14)
+2x Ablative Barrier
+2x Ansel 2.0
+2x Bumi 1.0
+2x Event Horizon
+2x Semak-samun
+3x Sleipnir
+1x Týr

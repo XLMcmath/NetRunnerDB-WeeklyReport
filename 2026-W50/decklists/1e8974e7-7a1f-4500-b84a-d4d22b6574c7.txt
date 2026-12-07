@@ -1,0 +1,28 @@
+;; title: 1+1 = win
+;; identity-code: 33104
+;; notes: https://netrunnerdb.com/en/decklist/1e8974e7-7a1f-4500-b84a-d4d22b6574c7/1-1-win
+
+Agenda (7)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+3x Send a Message
+
+Asset (18)
+3x Bladderwort
+3x Byte!
+3x Cohort Guidance Program
+3x Phật Gioan Baotixita
+3x Regolith Mining License
+3x Spin Doctor
+
+Operation (9)
+3x Flood the Market
+3x Petty Cash
+3x Predictive Planogram
+
+ICE (15)
+3x Attini
+3x Lionsmane
+3x Semak-samun
+3x Tatu-Bola
+3x Tithe

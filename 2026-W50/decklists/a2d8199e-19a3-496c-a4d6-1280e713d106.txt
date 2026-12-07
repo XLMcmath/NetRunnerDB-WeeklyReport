@@ -1,0 +1,32 @@
+;; title: Turbid Green Water [2nd@OKORINA Münster 2026] (Knickknack)
+;; identity-code: 25040
+;; notes: https://netrunnerdb.com/en/decklist/a2d8199e-19a3-496c-a4d6-1280e713d106/turbid-green-water-2nd-okorina-m-nster-2026-knickknack-
+
+Event (18)
+3x Beta Build
+2x Burner
+3x Creative Commission
+2x Deep Dive
+2x Pinhole Threading
+3x Ritual
+3x Sure Gamble
+
+Hardware (8)
+2x DZMZ Optimizer
+3x Hermes
+3x Simulchip
+
+Program (17)
+3x Coalescence
+1x Hush
+2x Lobisomem
+3x Muse
+3x Orca
+1x Pelangi
+1x Pichação
+3x Self-modifying Code
+
+Resource (7)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+1x Paladin Poemu

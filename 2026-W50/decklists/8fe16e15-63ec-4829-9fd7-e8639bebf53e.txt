@@ -1,0 +1,33 @@
+;; title: [1st, 4-0 @ NS Startup CTK] Melies PlanoByte
+;; identity-code: 36036
+;; notes: https://netrunnerdb.com/en/decklist/8fe16e15-63ec-4829-9fd7-e8639bebf53e/-1st-4-0-ns-startup-ctk-melies-planobyte
+
+Agenda (10)
+1x Longevity Serum
+3x Lotus Haze
+3x Proprionegation
+3x Sericulture Expansion
+
+Asset (6)
+1x Byte!
+2x Humanoid Resources
+3x Spin Doctor
+
+Upgrade (7)
+2x Anoetic Void
+3x Mitra Aman
+2x The Red Room
+
+Operation (11)
+3x Hansei Review
+3x Hedge Fund
+3x Petty Cash
+2x Predictive Planogram
+
+ICE (15)
+2x Brân 1.0
+2x Bumi 1.0
+3x Empiricist
+2x Flyswatter
+3x Knowledge Seeker
+3x Lionsmane

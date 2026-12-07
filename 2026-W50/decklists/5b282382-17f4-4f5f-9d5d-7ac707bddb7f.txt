@@ -1,0 +1,31 @@
+;; title: [1st, 3-1 @ NS Startup CTK] MushlihaT
+;; identity-code: 35013
+;; notes: https://netrunnerdb.com/en/decklist/5b282382-17f4-4f5f-9d5d-7ac707bddb7f/-1st-3-1-ns-startup-ctk-mushlihat
+
+Event (31)
+3x Clean Getaway
+1x Creative Commission
+3x Jailbreak
+3x Kompromat
+1x Lie Low
+2x Maintenance Access
+2x Mutual Favor
+3x Overclock
+3x Sure Gamble
+3x Tailgate
+3x Transfer of Wealth
+3x Tread Lightly
+1x Wildcat Strike
+
+Hardware (4)
+1x Docklands Pass
+2x Pennyshaver
+1x The Tungsten Tailor
+
+Program (10)
+2x Buzzsaw
+2x Carmen
+1x Conduit
+1x Leech
+3x Marjanah
+1x Rising Tide

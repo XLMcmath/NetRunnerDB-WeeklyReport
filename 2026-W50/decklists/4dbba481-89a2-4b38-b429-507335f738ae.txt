@@ -1,0 +1,39 @@
+;; title: mallard
+;; identity-code: 34039
+;; notes: https://netrunnerdb.com/en/decklist/4dbba481-89a2-4b38-b429-507335f738ae/mallard
+
+Agenda (8)
+1x Fujii Asset Retrieval
+1x Longevity Serum
+3x Proprionegation
+3x Send a Message
+
+Asset (8)
+3x Charlotte Caçador
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (9)
+2x Adrian Seis
+2x Anoetic Void
+1x Isaac Liberdade
+3x La Costa Grid
+1x Vovô Ozetti
+
+Operation (8)
+3x Hansei Review
+3x Hedge Fund
+2x Petty Cash
+
+ICE (16)
+1x Attini
+3x Boto
+1x Brân 1.0
+1x Cloud Eater
+1x Empiricist
+2x Event Horizon
+1x Knowledge Seeker
+1x Mycoweb
+1x Saisentan
+3x Tatu-Bola
+1x Vampyronassa
