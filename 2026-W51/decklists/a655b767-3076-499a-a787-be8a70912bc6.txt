@@ -1,0 +1,36 @@
+;; title: (Do) I want to play Hermes 🤪
+;; identity-code: 35024
+;; notes: https://netrunnerdb.com/en/decklist/a655b767-3076-499a-a787-be8a70912bc6/-do-i-want-to-play-hermes-
+
+Event (16)
+1x Burner
+3x Creative Commission
+1x Deep Dive
+1x Illumination
+1x Jailbreak
+2x Pinhole Threading
+3x Ritual
+1x Spec Work
+3x Sure Gamble
+
+Hardware (8)
+1x AirbladeX (JSRF Ed.)
+2x DZMZ Optimizer
+2x Hermes
+3x Simulchip
+
+Program (13)
+3x Coalescence
+1x Cupellation
+1x Echelon
+1x Euler
+2x Muse
+1x Pelangi
+3x Propeller
+1x Revolver
+
+Resource (9)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+1x Hannah "Wheels" Pilintra
+2x “Knickknack” O’Brian

@@ -1,0 +1,35 @@
+;; title: HerMags (1-2, 6th @ North American Invitational)
+;; identity-code: 35024
+;; notes: https://netrunnerdb.com/en/decklist/9421afeb-665f-4c55-bd9c-96ac34dbf661/hermags-1-2-6th-north-american-invitational-
+
+Event (12)
+2x Burner
+3x Creative Commission
+1x Jailbreak
+3x Ritual
+3x Sure Gamble
+
+Hardware (7)
+2x DZMZ Optimizer
+2x Hermes
+3x Simulchip
+
+Program (16)
+3x Coalescence
+1x Cupellation
+1x Devadatta Drone
+1x Echelon
+1x Hush
+3x Muse
+2x Propeller
+1x Revolver
+1x Rising Tide
+1x Self-modifying Code
+1x Unity
+
+Resource (11)
+3x Dr. Nuka Vrolyck
+3x Environmental Testing
+1x Fencer Fueno
+3x “Knickknack” O’Brian
+1x “Pretty” Mary da Silva

@@ -1,0 +1,29 @@
+;; title: Silly Little Guys
+;; identity-code: 30001
+;; notes: https://netrunnerdb.com/en/decklist/fd2f0dd5-3ea0-49f7-9e76-f1474c46575e/silly-little-guys
+
+Event (7)
+2x Bahia Bands
+2x Steelskin Scarring
+3x Sure Gamble
+
+Hardware (5)
+2x GAMEDRAGON™ Pro
+3x Keiko
+
+Program (11)
+2x Banner
+2x Buzzsaw
+3x Gourmand
+2x Odore
+2x Stargate
+
+Resource (17)
+1x Amelia Earhart
+3x Daeg, First Net-Cat
+2x Daily Casts
+3x Fencer Fueno
+2x Mystic Maemi
+2x Paladin Poemu
+2x The Twinning
+2x Trickster Taka

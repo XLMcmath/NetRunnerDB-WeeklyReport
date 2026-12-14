@@ -1,0 +1,32 @@
+;; title: Criminals without Hermes... (Startup)
+;; identity-code: 35036
+;; notes: https://netrunnerdb.com/en/decklist/f003b325-0c99-4336-a402-69815a18ebb3/criminals-without-hermes-startup-
+
+Agenda (10)
+3x Aggressive Trendsetting
+1x Luminal Transubstantiation
+3x Méliès City Luxury Line
+3x Project Ingatan
+
+Asset (16)
+3x Humanoid Resources
+3x Nico Campaign
+2x Otto Campaign
+3x Regolith Mining License
+3x Spin Doctor
+2x Synchrocyclotron
+
+Operation (12)
+2x Flood the Market
+3x Hedge Fund
+2x Petty Cash
+3x Top-Down Solutions
+2x Touch-ups
+
+ICE (11)
+2x Bumi 1.0
+1x Flyswatter
+2x Palisade
+2x Reverb
+2x Scatter Field
+2x Sleipnir

@@ -1,0 +1,30 @@
+;; title: noodles - 4th @ Torino CTK 2026
+;; identity-code: 30035
+;; notes: https://netrunnerdb.com/en/decklist/5ad553d2-e2e6-4037-9d6c-96c582e4661d/noodles-4th-torino-ctk-2026
+
+Agenda (9)
+3x Midnight-3 Arcology
+3x Méliès City Luxury Line
+3x Élivágar Bifurcation
+
+Asset (6)
+3x Humanoid Resources
+3x Spin Doctor
+
+Upgrade (6)
+3x Perfect Recall
+3x Tranquility Home Grid
+
+Operation (12)
+2x Active Policing
+3x Hedge Fund
+1x Scapenet
+3x Seamless Launch
+3x Your Digital Life
+
+ICE (11)
+2x Drafter
+1x Flyswatter
+2x Hagen
+3x M.I.C.
+3x Tatu-Bola

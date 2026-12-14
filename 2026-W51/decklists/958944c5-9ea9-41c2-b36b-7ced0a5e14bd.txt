@@ -1,0 +1,32 @@
+;; title: Toxic Egg [Bansgiving]
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/958944c5-9ea9-41c2-b36b-7ced0a5e14bd/toxic-egg-bansgiving-
+
+Agenda (12)
+1x Blood in the Water
+3x Fujii Asset Retrieval
+1x Hybrid Release
+1x Longevity Serum
+3x Regenesis
+3x Sting!
+
+Asset (21)
+3x Bladderwort
+1x Byte!
+3x Cohort Guidance Program
+2x Hostile Architecture
+3x Moon Pool
+3x Phật Gioan Baotixita
+3x Reaper Function
+3x Spin Doctor
+
+Operation (6)
+3x Hansei Review
+3x Petty Cash
+
+ICE (10)
+3x Anemone
+1x Boto
+1x Lionsmane
+2x Semak-samun
+3x Sleipnir

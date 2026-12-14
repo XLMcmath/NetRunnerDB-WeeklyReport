@@ -1,0 +1,33 @@
+;; title: Money Printer [Bansgiving]
+;; identity-code: 35024
+;; notes: https://netrunnerdb.com/en/decklist/569ca673-2b42-4100-a3b0-dbb5506ceb17/money-printer-bansgiving-
+
+Event (16)
+3x Burner
+3x Creative Commission
+2x Illumination
+3x Overclock
+3x Ritual
+2x Sure Gamble
+
+Hardware (8)
+3x DZMZ Optimizer
+2x LilyPAD
+3x Simulchip
+
+Program (12)
+1x Cezve
+1x Echelon
+1x Hush
+1x Propeller
+3x Rezeki
+1x Rising Tide
+3x Self-modifying Code
+1x Unity
+
+Resource (9)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+1x Paladin Poemu
+1x The Twinning
+1x Trickster Taka

@@ -1,0 +1,34 @@
+;; title: Restoring Hugo Cabret
+;; identity-code: 30043
+;; notes: https://netrunnerdb.com/en/decklist/1ec542d8-e935-481a-9025-d3c61b264ac0/restoring-hugo-cabret
+
+Agenda (8)
+3x Orbital Superiority
+3x See How They Run
+2x Send a Message
+
+Asset (7)
+3x Charlotte Caçador
+1x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (4)
+1x Anoetic Void
+3x La Costa Grid
+
+Operation (11)
+3x Hansei Review
+3x Hedge Fund
+2x Seamless Launch
+3x Unleash
+
+ICE (14)
+1x Bathynomus
+1x Biawak
+1x Boto
+3x Cloud Eater
+1x Flyswatter
+1x Konjin
+3x Mycoweb
+2x Semak-samun
+1x Týr

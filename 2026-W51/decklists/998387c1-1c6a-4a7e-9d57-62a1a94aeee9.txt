@@ -1,0 +1,28 @@
+;; title: [3rd @ Americas Invitational 26] MuslihaT - Combo PD Killer
+;; identity-code: 35013
+;; notes: https://netrunnerdb.com/en/decklist/998387c1-1c6a-4a7e-9d57-62a1a94aeee9/-3rd-americas-invitational-26-muslihat-combo-pd-killer
+
+Event (35)
+3x Bravado
+3x Carpe Diem
+3x Clean Getaway
+3x Concerto
+3x Deep Dive
+3x Jailbreak
+1x Mutual Favor
+1x Overclock
+3x Pinhole Threading
+1x Reprise
+2x S-Dobrado
+3x Sure Gamble
+1x Tailgate
+3x Transfer of Wealth
+2x Tread Lightly
+
+Hardware (3)
+3x Swift
+
+Program (7)
+2x Curupira
+3x Revolver
+2x Sang Kancil

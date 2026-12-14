@@ -1,0 +1,34 @@
+;; title: Bling Bang Bang Born Seb
+;; identity-code: 34066
+;; notes: https://netrunnerdb.com/en/decklist/99f0f588-cfc5-4a92-9be4-d00711537399/bling-bang-bang-born-seb
+
+Event (19)
+1x Katorga Breakout
+1x Pinhole Threading
+3x Privileged Access
+3x Raindrops Cut Stone
+3x Steelskin Scarring
+2x Strike Fund
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (7)
+3x Bling
+3x Devil Charm
+1x Solidarity Badge
+
+Program (8)
+2x Audrey v2
+1x Botulus
+3x Gourmand
+1x Leech
+1x Rising Tide
+
+Resource (13)
+3x Arruaceiras Crew
+1x Eru Ayase-Pessoa
+3x Friend of a Friend
+2x Hannah "Wheels" Pilintra
+1x Manuel Lattes de Moura
+2x No Free Lunch
+1x Valentina Ferreira Carvalho
