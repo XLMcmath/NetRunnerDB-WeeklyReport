@@ -1,0 +1,26 @@
+;; title: I Know a Guy who Knows a Guy who... (3rd @ Consumer Grade)
+;; identity-code: 34066
+;; notes: https://netrunnerdb.com/en/decklist/4b5b338d-d99c-4547-be96-24a3b6ff7061/i-know-a-guy-who-knows-a-guy-who-3rd-consumer-grade-
+
+Event (10)
+1x Pinhole Threading
+6x Privileged Access
+3x Transfer of Wealth
+
+Hardware (8)
+6x Devil Charm
+2x Solidarity Badge
+
+Program (5)
+3x Gourmand
+1x Leech
+1x Rising Tide
+
+Resource (22)
+6x Arruaceiras Crew
+1x Dr. Nuka Vrolyck
+1x Eru Ayase-Pessoa
+6x Friend of a Friend
+6x Hannah "Wheels" Pilintra
+1x Manuel Lattes de Moura
+1x Valentina Ferreira Carvalho

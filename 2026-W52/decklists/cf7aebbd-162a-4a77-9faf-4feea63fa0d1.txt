@@ -1,0 +1,28 @@
+;; title: Paper Walls (4th @ Consumer Grade)
+;; identity-code: 26113
+;; notes: https://netrunnerdb.com/en/decklist/cf7aebbd-162a-4a77-9faf-4feea63fa0d1/paper-walls-4th-consumer-grade-
+
+Agenda (13)
+3x Kingmaking
+3x Let Them Dream
+3x Oracle Thinktank
+3x Post-Truth Dividend
+1x Tomorrowʼs Headline
+
+Asset (10)
+4x Magistrate Revontulet
+6x Spin Doctor
+
+Upgrade (6)
+3x Hype Machine
+3x Mahkota Langit Grid
+
+Operation (3)
+3x Measured Response
+
+ICE (17)
+1x Afshar
+3x Congratulations!
+6x Loot Box
+6x Paywall
+1x Unsmiling Tsarevna

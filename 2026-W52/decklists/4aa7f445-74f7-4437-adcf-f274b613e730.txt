@@ -1,0 +1,28 @@
+;; title: Stabbed Six Times in the Liver (3rd @ Consumer Grade)
+;; identity-code: 30043
+;; notes: https://netrunnerdb.com/en/decklist/4aa7f445-74f7-4437-adcf-f274b613e730/stabbed-six-times-in-the-liver-3rd-consumer-grade-
+
+Agenda (7)
+3x Fujii Asset Retrieval
+3x Lotus Haze
+1x Send a Message
+
+Asset (6)
+3x Charlotte Caçador
+3x Spin Doctor
+
+Upgrade (11)
+2x Anoetic Void
+6x Ganked!
+3x La Costa Grid
+
+Operation (6)
+3x Hansei Review
+3x Hedge Fund
+
+ICE (14)
+4x Attini
+3x Boto
+1x Cloud Eater
+3x Empiricist
+3x Tatu-Bola

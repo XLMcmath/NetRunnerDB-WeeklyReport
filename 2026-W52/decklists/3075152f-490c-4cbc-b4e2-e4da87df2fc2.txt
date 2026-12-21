@@ -1,0 +1,34 @@
+;; title: Luxury Brand Taö
+;; identity-code: 30019
+;; notes: https://netrunnerdb.com/en/decklist/3075152f-490c-4cbc-b4e2-e4da87df2fc2/luxury-brand-ta-
+
+Event (16)
+2x Bravado
+3x Creative Commission
+3x Overclock
+3x Ritual
+2x Spec Work
+3x Sure Gamble
+
+Hardware (8)
+2x DZMZ Optimizer
+1x GAMEDRAGON™ Pro
+2x Hermes
+3x Simulchip
+
+Program (12)
+1x Azimat
+1x Cezve
+2x Coalescence
+1x Conduit
+1x Echelon
+1x Euler
+1x Gauss
+1x Propeller
+3x Self-modifying Code
+
+Resource (9)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+2x Telework Contract
+1x “Pretty” Mary da Silva

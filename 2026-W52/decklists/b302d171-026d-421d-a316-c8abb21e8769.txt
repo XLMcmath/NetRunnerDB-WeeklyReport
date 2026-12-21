@@ -1,0 +1,37 @@
+;; title: Drift Barbie [NA Invitational]
+;; identity-code: 33057
+;; notes: https://netrunnerdb.com/en/decklist/b302d171-026d-421d-a316-c8abb21e8769/drift-barbie-na-invitational-
+
+Agenda (10)
+1x Above the Law
+3x Eminent Domain
+3x Sacrifice Zone Expansion
+3x SDS Drone Deployment
+
+Asset (9)
+3x Anthill Excavation Contract
+3x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (8)
+1x Flagship
+3x Mavirus
+1x The Holo Man
+1x Tucana
+2x ZATO City Grid
+
+Operation (3)
+3x Hedge Fund
+
+ICE (19)
+2x Afshar
+2x Biawak
+3x Event Horizon
+1x Flyswatter
+1x Hafrún
+1x Kessleroid
+3x Maskirovka
+2x Mycoweb
+2x Stavka
+1x Tithe
+1x Winchester

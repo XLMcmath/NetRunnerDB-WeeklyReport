@@ -1,0 +1,37 @@
+;; title: I MISS YOU HOSHIKO (3rd @ BANSGIVING 2026)
+;; identity-code: 26066
+;; notes: https://netrunnerdb.com/en/decklist/17f50fc6-5b8f-4760-9064-0b1b953d74e3/i-miss-you-hoshiko-3rd-bansgiving-2026-
+
+Event (11)
+1x Clean Getaway
+1x Eye for an Eye
+3x Pinhole Threading
+3x Steelskin Scarring
+3x Sure Gamble
+
+Hardware (6)
+3x Gachapon
+2x Keiko
+1x Solidarity Badge
+
+Program (16)
+2x Audrey v2
+1x Azimat
+2x Buzzsaw
+1x Echelon
+3x Fermenter
+3x Gourmand
+1x Leech
+1x Revolver
+2x Rising Tide
+
+Resource (14)
+2x Daily Casts
+2x Dr. Nuka Vrolyck
+2x DreamNet
+1x Fencer Fueno
+1x Hannah "Wheels" Pilintra
+1x No Free Lunch
+2x Paladin Poemu
+2x The Twinning
+1x Trickster Taka

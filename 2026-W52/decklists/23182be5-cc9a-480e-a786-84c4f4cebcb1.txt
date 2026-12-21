@@ -1,0 +1,32 @@
+;; title: Straight Up Keeling It (3rd @ BANSGIVING 2026)
+;; identity-code: 30043
+;; notes: https://netrunnerdb.com/en/decklist/23182be5-cc9a-480e-a786-84c4f4cebcb1/straight-up-keeling-it-3rd-bansgiving-2026-
+
+Agenda (6)
+3x Fujii Asset Retrieval
+3x Send a Message
+
+Asset (8)
+3x Dr. Vientiane Keeling
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (5)
+2x Anoetic Void
+2x Ganked!
+1x Manegarm Skunkworks
+
+Operation (11)
+3x Hansei Review
+3x Hedge Fund
+2x Mindscaping
+1x Petty Cash
+1x Predictive Planogram
+1x Simulation Reset
+
+ICE (14)
+3x Anemone
+2x Brân 1.0
+3x Empiricist
+3x Tatu-Bola
+3x Vampyronassa

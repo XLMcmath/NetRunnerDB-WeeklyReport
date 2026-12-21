@@ -1,0 +1,33 @@
+;; title: REGender Hosh
+;; identity-code: 30001
+;; notes: https://netrunnerdb.com/en/decklist/a5b298d1-6210-4448-9f29-f740db295df3/regender-hosh
+
+Event (12)
+3x Pinhole Threading
+3x Raindrops Cut Stone
+3x Steelskin Scarring
+3x Sure Gamble
+
+Hardware (9)
+3x Gachapon
+2x Keiko
+2x Simulchip
+1x Solidarity Badge
+1x The Tungsten Tailor
+
+Program (13)
+2x Botulus
+2x Buzzsaw
+1x Echelon
+2x Fermenter
+2x Gourmand
+1x Revolver
+3x Rising Tide
+
+Resource (11)
+3x Daily Casts
+2x Dr. Nuka Vrolyck
+1x Fencer Fueno
+2x Paladin Poemu
+2x The Twinning
+1x Trickster Taka

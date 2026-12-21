@@ -1,0 +1,37 @@
+;; title: CLOSE QUARTERS SCIFI WEAPON ~ FORBIDDEN TECHNIQUE
+;; identity-code: 34020
+;; notes: https://netrunnerdb.com/en/decklist/bcd55dcd-2a82-4497-9c9b-c2b5453895b1/close-quarters-scifi-weapon-forbidden-technique
+
+Event (15)
+3x Creative Commission
+2x Deep Dive
+3x Overclock
+1x Pinhole Threading
+3x Ritual
+3x Sure Gamble
+
+Hardware (8)
+1x AirbladeX (JSRF Ed.)
+2x DZMZ Optimizer
+2x LilyPAD
+3x Simulchip
+
+Program (19)
+1x Chromatophores
+3x Coalescence
+1x Euler
+1x Hush
+3x Muse
+1x Physarum Entangler
+2x Pichação
+3x Propeller
+1x Revolver
+1x Rising Tide
+2x World Tree
+
+Resource (9)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+1x Environmental Testing
+1x Hannah "Wheels" Pilintra
+1x Paladin Poemu

@@ -1,0 +1,35 @@
+;; title: Skunkvoid Au Co (2-1, 6th @ North American Invitational)
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/f08a97dc-8911-474e-9223-b0c8d3d9b2ba/skunkvoid-au-co-2-1-6th-north-american-invitational-
+
+Agenda (8)
+3x Fujii Asset Retrieval
+1x Longevity Serum
+3x Lotus Haze
+1x Send a Message
+
+Asset (6)
+3x Charlotte Caçador
+3x Spin Doctor
+
+Upgrade (11)
+2x Anoetic Void
+3x La Costa Grid
+2x Manegarm Skunkworks
+3x Mitra Aman
+1x The Red Room
+
+Operation (9)
+3x Hansei Review
+3x Hedge Fund
+3x Petty Cash
+
+ICE (15)
+3x Anemone
+3x Boto
+1x Brân 1.0
+1x Empiricist
+1x Flyswatter
+1x Lionsmane
+3x Tatu-Bola
+2x Tocsin

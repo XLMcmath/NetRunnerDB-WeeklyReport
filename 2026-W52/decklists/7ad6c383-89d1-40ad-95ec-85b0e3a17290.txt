@@ -1,0 +1,34 @@
+;; title: BANSGIVING 2026: Trash a card for ya Nani
+;; identity-code: 33001
+;; notes: https://netrunnerdb.com/en/decklist/7ad6c383-89d1-40ad-95ec-85b0e3a17290/bansgiving-2026-trash-a-card-for-ya-nani
+
+Event (22)
+2x Chastushka
+1x Direct Access
+1x Eye for an Eye
+1x Finality
+2x Katorga Breakout
+1x Pinhole Threading
+3x Raindrops Cut Stone
+2x Running Hot
+3x Steelskin Scarring
+3x Strike Fund
+3x Sure Gamble
+
+Hardware (7)
+2x AirbladeX (JSRF Ed.)
+3x Ghosttongue
+2x Marrow
+
+Program (9)
+1x Abaasy
+2x Begemot
+3x Botulus
+2x Fermenter
+1x Revolver
+
+Resource (9)
+3x Dr. Nuka Vrolyck
+2x No Free Lunch
+1x Nurse Hạnh
+3x Tsakhia "Bankhar" Gantulga

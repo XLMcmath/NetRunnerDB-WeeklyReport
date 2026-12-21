@@ -1,0 +1,31 @@
+;; title: NO LONGER RUNNER ~ FORBIDDEN TECHNIQUE
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/306d13fa-621a-4ad5-ae4a-28b6a51a4e7d/no-longer-runner-forbidden-technique
+
+Agenda (13)
+3x Fujii Asset Retrieval
+3x Hybrid Release
+1x Longevity Serum
+3x Regenesis
+3x Sting!
+
+Asset (19)
+3x Bladderwort
+3x Cohort Guidance Program
+2x Hostile Architecture
+3x Moon Pool
+3x Phật Gioan Baotixita
+3x Spin Doctor
+2x The Powers That Be
+
+Operation (7)
+3x Hansei Review
+1x Measured Response
+3x Petty Cash
+
+ICE (10)
+3x Anemone
+1x Attini
+2x Empiricist
+1x Flyswatter
+3x Semak-samun

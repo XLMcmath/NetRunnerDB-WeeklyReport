@@ -1,0 +1,29 @@
+;; title: SECRET; WEAPON
+;; identity-code: 35002
+;; notes: https://netrunnerdb.com/en/decklist/6e239a0f-42ee-4335-a1f1-928be3a76737/secret-weapon
+
+Event (11)
+2x Rejig
+3x Steelskin Scarring
+3x Strike Fund
+3x Sure Gamble
+
+Hardware (8)
+3x Detente
+3x Gachapon
+2x The Tungsten Tailor
+
+Program (11)
+2x Buzzsaw
+2x Corsair
+3x Fermenter
+2x Leech
+2x Odore
+
+Resource (15)
+3x Daily Casts
+2x Paladin Poemu
+3x Penumbral Toolkit
+2x The Twinning
+2x Trickster Taka
+3x Verbal Plasticity

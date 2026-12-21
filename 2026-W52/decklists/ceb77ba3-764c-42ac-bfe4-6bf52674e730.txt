@@ -1,0 +1,38 @@
+;; title: Friendly Flatline
+;; identity-code: 30059
+;; notes: https://netrunnerdb.com/en/decklist/ceb77ba3-764c-42ac-bfe4-6bf52674e730/friendly-flatline
+
+Agenda (13)
+1x Above the Law
+3x Greenmail
+3x Off the Books
+3x Offworld Office
+3x Send a Message
+
+Asset (10)
+3x Anthill Excavation Contract
+2x Byte!
+3x Clearinghouse
+2x Spin Doctor
+
+Upgrade (3)
+1x Mahkota Langit Grid
+2x Malapert Data Vault
+
+Operation (14)
+3x Government Subsidy
+3x Hedge Fund
+3x Key Performance Indicators
+3x Petty Cash
+2x Sprint
+
+ICE (21)
+2x Ballista
+2x Biawak
+3x Bumi 1.0
+2x Diviner
+3x Kessleroid
+2x Palisade
+2x Pharos
+2x Syailendra
+3x Whitespace

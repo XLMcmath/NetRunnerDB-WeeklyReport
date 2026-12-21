@@ -1,0 +1,24 @@
+;; title: 6 big BOOMs for your dead brother (4th @ Consumer Grade)
+;; identity-code: 35012
+;; notes: https://netrunnerdb.com/en/decklist/5b9e9ea4-fbe6-4ac9-8eb9-566b760efea2/6-big-booms-for-your-dead-brother-4th-consumer-grade-
+
+Event (11)
+3x Illumination
+2x Pinhole Threading
+6x Transfer of Wealth
+
+Hardware (12)
+6x Boomerang
+2x Hermes
+2x Poison Vial
+2x Prognostic Q-Loop
+
+Program (7)
+5x Cezve
+2x Cupellation
+
+Resource (15)
+3x Daily Casts
+3x Dr. Nuka Vrolyck
+6x Open Market
+3x The Class Act

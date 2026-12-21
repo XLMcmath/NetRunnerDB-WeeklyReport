@@ -1,0 +1,36 @@
+;; title: BANSGIVING 2026: Make an Egg for ya Nani
+;; identity-code: 35046
+;; notes: https://netrunnerdb.com/en/decklist/d363a3ea-9eef-4091-a295-53f2bc469ef2/bansgiving-2026-make-an-egg-for-ya-nani
+
+Agenda (10)
+2x Blood in the Water
+2x Fujii Asset Retrieval
+2x Hybrid Release
+1x Longevity Serum
+3x Lotus Haze
+
+Asset (11)
+2x Bladderwort
+3x Cohort Guidance Program
+3x Phật Gioan Baotixita
+3x Spin Doctor
+
+Upgrade (5)
+2x Mitra Aman
+3x Nanisivik Grid
+
+Operation (9)
+2x Hansei Review
+1x Kakurenbo
+2x Measured Response
+2x Petty Cash
+2x Seamless Launch
+
+ICE (14)
+3x Anemone
+3x Bathynomus
+2x Boto
+1x Cloud Eater
+2x Flyswatter
+1x Mycoweb
+2x Semak-samun

@@ -1,0 +1,34 @@
+;; title: The Slammer (SCRUBS-EA Sports showmatch)
+;; identity-code: 35035
+;; notes: https://netrunnerdb.com/en/decklist/373f97ec-c041-471e-8b24-d19a503f3e69/the-slammer-scrubs-ea-sports-showmatch-
+
+Agenda (8)
+3x Architect Deployment Test
+1x Let Them Dream
+3x Méliès City Luxury Line
+1x Vulnerability Audit
+
+Asset (6)
+3x Humanoid Resources
+3x Spin Doctor
+
+Upgrade (6)
+3x Mercia B4LL4RD
+3x Tranquility Home Grid
+
+Operation (14)
+3x Armed Asset Protection
+3x Greasing the Palm
+3x Hedge Fund
+2x Predictive Planogram
+3x Seamless Launch
+
+ICE (15)
+3x Brân 1.0
+3x Bumi 1.0
+1x Drafter
+1x Flyswatter
+1x Hafrún
+1x Hagen
+3x M.I.C.
+2x Sleipnir
