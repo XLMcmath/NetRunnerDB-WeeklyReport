@@ -1,0 +1,33 @@
+;; title: Orbital Toll
+;; identity-code: 26120
+;; notes: https://netrunnerdb.com/en/decklist/39e9ec6d-1d21-454d-82cf-c2a43d66b9be/orbital-toll
+
+Agenda (8)
+1x Above the Law
+3x Off the Books
+2x SDS Drone Deployment
+2x The Basalt Spire
+
+Asset (9)
+3x Anthill Excavation Contract
+3x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (4)
+2x Anoetic Void
+2x Tranquility Home Grid
+
+Operation (11)
+3x Hedge Fund
+3x Key Performance Indicators
+3x Measured Response
+2x NAPD Cordon
+
+ICE (17)
+2x Afshar
+3x Descent
+2x Envelopment
+3x Event Horizon
+2x Kessleroid
+3x Maskirovka
+2x Winchester

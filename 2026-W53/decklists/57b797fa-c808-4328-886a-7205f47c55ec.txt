@@ -1,0 +1,28 @@
+;; title: Doll Face
+;; identity-code: 33001
+;; notes: https://netrunnerdb.com/en/decklist/57b797fa-c808-4328-886a-7205f47c55ec/doll-face
+
+Event (27)
+2x Chastushka
+3x Creative Commission
+2x Finality
+2x Katorga Breakout
+3x Pinhole Threading
+3x Raindrops Cut Stone
+3x Running Hot
+3x Steelskin Scarring
+3x Strike Fund
+3x Sure Gamble
+
+Hardware (5)
+3x Ghosttongue
+2x Marrow
+
+Program (9)
+2x Begemot
+2x Fermenter
+5x Matryoshka
+
+Resource (4)
+3x Dr. Nuka Vrolyck
+1x Nurse Hạnh

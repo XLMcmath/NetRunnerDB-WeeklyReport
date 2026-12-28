@@ -1,0 +1,34 @@
+;; title: Measured Stinkeeling
+;; identity-code: 36036
+;; notes: https://netrunnerdb.com/en/decklist/8fe30df3-25eb-4ef0-8d94-b1376d383c40/measured-stinkeeling
+
+Agenda (10)
+3x Fujii Asset Retrieval
+2x Let Them Dream
+3x Regenesis
+2x Sisyphus Protocol
+
+Asset (12)
+1x Byte!
+3x Charlotte Caçador
+3x Dr. Vientiane Keeling
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (4)
+1x Anoetic Void
+3x La Costa Grid
+
+Operation (8)
+3x Hansei Review
+2x Hedge Fund
+2x Measured Response
+1x Unleash
+
+ICE (15)
+3x Attini
+3x Boto
+2x Cloud Eater
+3x Empiricist
+1x Hammer
+3x Tatu-Bola

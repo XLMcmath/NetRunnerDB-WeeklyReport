@@ -1,0 +1,33 @@
+;; title: Absolution is denied for those who run
+;; identity-code: 33104
+;; notes: https://netrunnerdb.com/en/decklist/a0382483-094b-4507-8a96-7caa6ea0ecbf/absolution-is-denied-for-those-who-run
+
+Agenda (7)
+3x Fujii Asset Retrieval
+3x Send a Message
+1x Vulnerability Audit
+
+Asset (12)
+3x Byte!
+3x Charlotte Caçador
+3x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (5)
+2x Anoetic Void
+3x La Costa Grid
+
+Operation (9)
+3x Hansei Review
+3x Hedge Fund
+3x Petty Cash
+
+ICE (16)
+1x Attini
+3x Brân 1.0
+1x Bumi 1.0
+2x Cloud Eater
+2x Funhouse
+2x Ivik
+2x Mycoweb
+3x Vicsek

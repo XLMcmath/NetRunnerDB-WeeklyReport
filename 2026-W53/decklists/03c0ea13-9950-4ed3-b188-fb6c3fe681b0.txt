@@ -1,0 +1,36 @@
+;; title: 🎨 The Art of Tri-Maf 🪃
+;; identity-code: 35012
+;; notes: https://netrunnerdb.com/en/decklist/03c0ea13-9950-4ed3-b188-fb6c3fe681b0/-the-art-of-tri-maf-
+
+Event (12)
+2x Bravado
+3x Clean Getaway
+1x Reprise
+3x Sure Gamble
+3x Window of Opportunity
+
+Hardware (11)
+1x Alarm Clock
+3x Boomerang
+2x DZMZ Optimizer
+2x Pennyshaver
+1x Prognostic Q-Loop
+1x Simulchip
+1x WAKE Implant v2A-JRJ
+
+Program (10)
+1x Carmen
+2x Cezve
+1x Curupira
+1x Revolver
+2x Saci
+1x Shibboleth
+2x Stowaway
+
+Resource (13)
+2x No Free Lunch
+3x Open Market
+2x The Class Act
+1x The Twinning
+2x Urban Art Vernissage
+3x Verbal Plasticity

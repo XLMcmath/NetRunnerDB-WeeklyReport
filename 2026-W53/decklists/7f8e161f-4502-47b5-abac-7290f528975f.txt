@@ -1,0 +1,33 @@
+;; title: digital noodles
+;; identity-code: 36009
+;; notes: https://netrunnerdb.com/en/decklist/7f8e161f-4502-47b5-abac-7290f528975f/digital-noodles
+
+Event (17)
+3x Bravado
+3x Clean Getaway
+1x Meeting of Minds
+2x Pinhole Threading
+2x Privileged Access
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (3)
+1x Boomerang
+2x Hermes
+
+Program (10)
+2x Cezve
+2x Cupellation
+2x Curupira
+2x Revolver
+2x Shibboleth
+
+Resource (16)
+3x Daily Casts
+3x DreamNet
+1x Mystic Maemi
+3x Open Market
+1x Paladin Poemu
+3x The Class Act
+1x The Twinning
+1x “Knickknack” O’Brian

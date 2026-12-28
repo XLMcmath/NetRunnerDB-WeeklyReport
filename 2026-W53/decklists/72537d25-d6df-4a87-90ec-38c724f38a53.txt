@@ -1,0 +1,31 @@
+;; title: Deep Dive Sable (2nd OMM Restricted 2026)
+;; identity-code: 33011
+;; notes: https://netrunnerdb.com/en/decklist/72537d25-d6df-4a87-90ec-38c724f38a53/deep-dive-sable-2nd-omm-restricted-2026-
+
+Event (28)
+3x Bravado
+3x Carpe Diem
+3x Clean Getaway
+3x Deep Dive
+3x Lie Low
+1x Maintenance Access
+1x Mutual Favor
+2x Pinhole Threading
+3x S-Dobrado
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (6)
+3x Boomerang
+3x Swift
+
+Program (5)
+1x Curupira
+2x Malandragem
+1x Revolver
+1x Shibboleth
+
+Resource (6)
+2x Backstitching
+1x Info Bounty
+3x The Class Act

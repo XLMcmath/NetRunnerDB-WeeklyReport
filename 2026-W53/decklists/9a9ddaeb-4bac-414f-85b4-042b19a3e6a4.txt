@@ -1,0 +1,33 @@
+;; title: Melu keeling restricted standard
+;; identity-code: 36036
+;; notes: https://netrunnerdb.com/en/decklist/9a9ddaeb-4bac-414f-85b4-042b19a3e6a4/melu-keeling-restricted-standard
+
+Agenda (10)
+3x Fujii Asset Retrieval
+2x Let Them Dream
+3x Regenesis
+2x Sisyphus Protocol
+
+Asset (11)
+3x Charlotte Caçador
+3x Dr. Vientiane Keeling
+2x Regolith Mining License
+3x Spin Doctor
+
+Upgrade (4)
+1x Anoetic Void
+3x La Costa Grid
+
+Operation (9)
+3x Hansei Review
+3x Hedge Fund
+2x Measured Response
+1x Unleash
+
+ICE (15)
+3x Attini
+3x Boto
+2x Cloud Eater
+3x Empiricist
+1x Hammer
+3x Tatu-Bola

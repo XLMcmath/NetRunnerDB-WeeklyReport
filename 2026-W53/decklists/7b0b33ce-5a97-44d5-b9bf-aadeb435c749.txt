@@ -1,0 +1,33 @@
+;; title: [3rd @ OMM - Restricted] Keeling Jungle
+;; identity-code: 36036
+;; notes: https://netrunnerdb.com/en/decklist/7b0b33ce-5a97-44d5-b9bf-aadeb435c749/-3rd-omm-restricted-keeling-jungle
+
+Agenda (8)
+3x Fujii Asset Retrieval
+3x Lotus Haze
+1x Offworld Office
+1x Send a Message
+
+Asset (11)
+2x Byte!
+3x Charlotte Caçador
+3x Dr. Vientiane Keeling
+3x Spin Doctor
+
+Upgrade (11)
+2x Anoetic Void
+3x Ganked!
+3x La Costa Grid
+3x Mitra Aman
+
+Operation (3)
+3x Hedge Fund
+
+ICE (16)
+3x Anemone
+2x Attini
+3x Brân 1.0
+1x Cloud Eater
+3x Empiricist
+1x Flyswatter
+3x Tatu-Bola

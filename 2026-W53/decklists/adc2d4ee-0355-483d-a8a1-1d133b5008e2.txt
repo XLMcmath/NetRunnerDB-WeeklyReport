@@ -1,0 +1,33 @@
+;; title: 2Goods Bling - 4th @ Torino CTK 2026
+;; identity-code: 34066
+;; notes: https://netrunnerdb.com/en/decklist/adc2d4ee-0355-483d-a8a1-1d133b5008e2/2goods-bling-4th-torino-ctk-2026
+
+Event (5)
+2x Illumination
+3x Privileged Access
+
+Hardware (8)
+3x Bling
+2x Borrowed Goods
+2x Devil Charm
+1x The Tungsten Tailor
+
+Program (13)
+2x Buzzsaw
+3x Fermenter
+3x Gourmand
+2x Hantu
+1x Leech
+2x Rising Tide
+
+Resource (20)
+3x Arruaceiras Crew
+2x Dr. Nuka Vrolyck
+1x Eru Ayase-Pessoa
+3x Friend of a Friend
+3x Hannah "Wheels" Pilintra
+1x Manuel Lattes de Moura
+1x No Free Lunch
+3x Smartware Distributor
+2x Stoneship Chart Room
+1x Valentina Ferreira Carvalho

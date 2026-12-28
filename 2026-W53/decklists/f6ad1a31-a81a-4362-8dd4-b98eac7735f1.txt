@@ -1,0 +1,36 @@
+;; title: 1-7-1 Zone Defense (FULL GUIDE)
+;; identity-code: 30059
+;; notes: https://netrunnerdb.com/en/decklist/f6ad1a31-a81a-4362-8dd4-b98eac7735f1/1-7-1-zone-defense-full-guide-
+
+Agenda (9)
+1x Above the Law
+1x Greenmail
+3x Let Them Dream
+3x Sacrifice Zone Expansion
+1x The Basalt Spire
+
+Asset (3)
+3x Charlotte Caçador
+
+Upgrade (2)
+2x Malapert Data Vault
+
+Operation (15)
+2x Digital Rights Management
+3x Hedge Fund
+1x Key Performance Indicators
+2x Measured Response
+1x Myōshu
+3x Petty Cash
+1x Reanimation Protocol
+2x Seamless Launch
+
+ICE (15)
+3x Afshar
+2x Event Horizon
+1x Flyswatter
+3x Maskirovka
+1x Pharos
+2x Tocsin
+2x Tree Line
+1x Winchester

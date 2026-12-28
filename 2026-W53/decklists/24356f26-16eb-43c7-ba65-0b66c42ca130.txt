@@ -1,0 +1,28 @@
+;; title: [3rd @ OMM - Restricted] Dolls MissT
+;; identity-code: 35013
+;; notes: https://netrunnerdb.com/en/decklist/24356f26-16eb-43c7-ba65-0b66c42ca130/-3rd-omm-restricted-dolls-misst
+
+Event (21)
+3x Bahia Bands
+3x Bravado
+3x Carpe Diem
+3x Clean Getaway
+3x Pinhole Threading
+3x Sure Gamble
+3x Transfer of Wealth
+
+Hardware (2)
+2x Hermes
+
+Program (11)
+3x Cezve
+1x Marjanah
+6x Matryoshka
+1x Revolver
+
+Resource (11)
+3x Daily Casts
+1x Hannah "Wheels" Pilintra
+2x Mystic Maemi
+3x The Class Act
+2x The Twinning
